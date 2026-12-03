@@ -1,0 +1,125 @@
+386	Verilen {karakter dizisinde|string+DA} {parantezleri|bracket+lArI} {dengelemek|balance+ etmek} için gereken en az {yer değiştirme|swap} sayısını bulan bir {fonksiyon|function} yaz.
+387	{Onaltılık|hexadecimal} sayının çift mi tek mi olduğunu {kontrol eden|check+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+388	2'nin n'den küçük ya da eşit olan en büyük {kuvvetini|power+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+389	n'inci {=Lucas} sayısını bulan bir {fonksiyon|function} yaz.
+390	Bir {listedeki|list+DAkI} tüm {öğelerin|item+lAr(n)In} başına verilen bir {karakter dizisini|string+(y)I} {ekleyen|insert+ eden} bir {fonksiyon|function} yaz.
+391	Birden fazla {listeyi|list+(y)I} {iç içe sözlüğe|nested dictionary+(y)A} {dönüştüren|convert+ eden} bir {fonksiyon|function} yaz.
+392	Verilen f(n) = max( (f(n/2) + f(n/3) + f(n/4) + f(n/5)), n) denklemini kullanarak elde edilebilecek en büyük {toplamı|sum+(y)I} bulan bir {fonksiyon|function} yaz.
+393	lambda {fonksiyonu|function+(s)I} kullanarak en büyük {uzunluğa|length+(y)A} sahip {listeyi|list+(y)I} bulan bir {fonksiyon|function} yaz.
+394	Verilen {demetin|tuple+(n)In} {elemanlarının|element+lArI(n)In} birbirinden farklı olup olmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+395	Verilen bir {karakter dizisindeki|string+DAkI} tekrar etmeyen ilk {karakteri|character+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+396	{Düzenli ifade|regex} kullanarak verilen {karakter dizisinin|string+(n)In} aynı {karakterle|character+(y)lA} başlayıp bitip bitmediğini {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+397	Belirli üç sayının {medyanını|median+(n)I} bulan bir {fonksiyon|function} yaz.
+398	Verilen bir {listedeki|list+DAkI} her sayının {basamaklarının|digit+lArI(n)In} {toplamını|sum+(s)I(n)I} hesaplayan bir {fonksiyon|function} yaz.
+399	Verilen {demetler|tuple+lAr} üzerinde matematiksel {bit düzeyinde XOR|bitwise xor} {işlemi|operation+(s)I} yapan bir {fonksiyon|function} yaz.
+400	Verilen {listede|list+DA}, sıradan bağımsız olarak, {benzersiz|unique} {demetlerin|tuple+lAr(n)In} {sıklığını|frequency+(s)I(n)I} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+401	Verilen iki {iç içe|nested} {demette|tuple+DA} {demet|tuple} {elemanlarını|element+lArI(n)I} {indeks|index} bazında toplayan bir {fonksiyon|function} yaz.
+402	ncr%p {değerini|value+(y)I} hesaplayan bir {fonksiyon|function} yaz.
+403	{Düzenli ifade|regex} kullanarak bir {web adresinin|url+(n)In} geçerli olup olmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+404	İki sayının en küçüğünü bulan bir python {fonksiyonu|function+(s)I} yaz.
+405	Bir {elemanın|element+(n)In} bir {demet|tuple} içinde bulunup bulunmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+406	Verilen bir sayının {eşliğini|parity+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+407	Verilen bir sayının {rakamlarını|digit+lArI(n)I} yeniden düzenleyerek bir sonraki daha büyük sayıyı oluşturan bir {fonksiyon|function} yaz.
+408	Birinci {diziden|array+DAn} bir {eleman|element} ve ikinci {diziden|array+DAn} bir {elemandan|element+DAn} oluşan k tane {çifti|pair+(y)I} bulan bir {fonksiyon|function} yaz.
+409	Verilen bir {listedeki|list+DAkI} {demet|tuple} {çiftlerinden|pair+lArI(n)DAn} en küçük çarpımı bulan bir {fonksiyon|function} yaz.
+410	Verilen {heterojen|heterogeneous} bir {listedeki|list+DAkI} en küçük {değeri|value+(y)I} bulan bir {fonksiyon|function} yaz.
+411	{Düzenli ifade|regex} kullanarak verilen {=snake case} {karakter dizisini|string+(y)I} {=camel case} {karakter dizisine|string+(y)A} {dönüştüren|convert+ eden} bir {fonksiyon|function} yaz.
+412	Verilen bir {listeden|list+DAn} tek sayıları {kaldıran|remove+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+413	Verilen bir {demet|tuple} {listesinden|list+(s)I(n)DAn} n'inci {elemanı|element+(y)I} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+414	Bir {değerin|value+(n)In} bir {dizide|sequence+DA} bulunup bulunmadığını {kontrol eden|check+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+415	Verilen bir {tam sayı|integer} {dizisinden|array+(s)I(n)DAn} çarpımı en büyük olan {çifti|pair+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+416	Verilen sayıyı {özyinelemeli|recursive} olarak üç parçaya bölüp parçaları toplayarak elde edilebilecek en büyük {toplamı|sum+(y)I} bulan bir {fonksiyon|function} yaz.
+417	Verilen {demet|tuple} {listesindeki|list+(s)I(n)DAkI} ortak ilk {elemanı|element+(y)I} bulan bir {fonksiyon|function} yaz.
+418	En büyük {uzunluğa|length+(y)A} sahip {alt listeyi|sublist+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+419	Verilen bir sayı {listesindeki|list+(s)I(n)DAkI} her sayıyı {yuvarlayıp|round+ edip} toplam {değeri|sum+(y)I} {listenin|list+(n)In} {uzunluğuyla|length+(s)I(y)lA} çarparak yazdıran bir {fonksiyon|function} yaz.
+420	İlk n çift doğal sayının küplerinin {toplamını|sum+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+421	{Demetin|tuple+(n)In} her {elemanını|element+(s)I(n)I} {ayırıcıyla|delimiter+(y)lA} {birleştiren|concatenate+ eden} bir {fonksiyon|function} yaz.
+422	İlk n doğal sayının küplerinin {ortalamasını|average+(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+423	Altın madeni problemini çözen bir {fonksiyon|function} yaz.
+424	Verilen {demetteki|tuple+DAkI} her {karakter dizisinin|string+(n)In} yalnızca son {indeksteki|index+DAkI} {elemanını|element+(s)I(n)I} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+425	Belirli bir {eleman|element} içeren {alt listelerin|sublist+lAr(n)In} sayısını {sayan|count+ eden} bir {fonksiyon|function} yaz.
+426	lambda {fonksiyonu|function+(s)I} kullanarak tek sayıları {filtreleyen|filter+ eden} bir {fonksiyon|function} yaz.
+427	{Düzenli ifade|regex} kullanarak yyyy-mm-dd {biçimindeki|format+(s)I(n)DAkI} bir {tarihi|date+(y)I} dd-mm-yyyy {biçimine|format+(s)I(n)A} {dönüştüren|convert+ eden} bir {fonksiyon|function} yaz.
+428	Verilen {diziyi|array+(y)I} {kabuk sıralaması|shell sort} kullanarak {sıralayan|sort+ eden} bir {fonksiyon|function} yaz.
+429	Verilen iki {demetten|tuple+DAn} {eleman|element} bazında ve {demetlerini|tuple+lArI(n)I} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+430	Bir parabolün doğrultmanını bulan bir {fonksiyon|function} yaz.
+431	İki {liste|list} alıp en az bir ortak {elemanları|element+lArI} varsa true {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+432	Bir yamuğun orta tabanını bulan bir {fonksiyon|function} yaz.
+433	Girilen sayının verilen {dizinin|array+(n)In} {elemanlarından|element+lArI(n)DAn} büyük olup olmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+434	Bir a ve ardından bir ya da daha fazla b içeren bir {karakter dizisiyle|string+(y)lA} eşleşen bir {fonksiyon|function} yaz.
+435	Verilen bir sayının son {basamağını|digit+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+436	Bir {listedeki|list+DAkI} negatif sayıları yazdıran bir python {fonksiyonu|function+(s)I} yaz.
+437	Bir {karakter dizisindeki|string+DAkI} tek {karakterleri|character+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+438	İki yönlü {demet|tuple} {çiftlerini|pair+lArI(n)I} {sayan|count+ eden} bir {fonksiyon|function} yaz.
+439	Birden fazla {tam sayıdan|integer+DAn} oluşan bir {listeyi|list+(y)I} tek bir {tam sayıya|integer+(y)A} {dönüştüren|convert+ eden} bir {fonksiyon|function} yaz.
+440	Verilen bir {cümledeki|sentence+DAkI} tüm {zarfları|adverb+lArI} ve {konumlarını|position+lArI(n)I} bulan bir {fonksiyon|function} yaz.
+441	Bir küpün yüzey alanını bulan bir {fonksiyon|function} yaz.
+442	Bir {tam sayı|integer} {dizisindeki|array+(s)I(n)DAkI} pozitif sayıların oranını bulan bir {fonksiyon|function} yaz.
+443	Verilen {listedeki|list+DAkI} en büyük negatif sayıyı bulan bir python {fonksiyonu|function+(s)I} yaz.
+444	Verilen {demet|tuple} {listesindeki|list+(s)I(n)DAkI} her {demeti|tuple+(y)I} k kadar {kırpan|trim+ eden} bir {fonksiyon|function} yaz.
+445	Verilen iki {demetteki|tuple+DAkI} {demet|tuple} {elemanlarını|element+lArI(n)I} {indeks|index} bazında çarpan bir {fonksiyon|function} yaz.
+446	Bir {listenin|list+(n)In} tüm {elemanlarının|element+lArI(n)In} bir {demette|tuple+DA} kaç kez geçtiğini {sayan|count+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+447	lambda {fonksiyonu|function+(s)I} kullanarak bir {listedeki|list+DAkI} her bir {elemanın|element+(n)In} küpünü bulan bir {fonksiyon|function} yaz.
+448	{=Perrin} sayılarının {toplamını|sum+(s)I(n)I} hesaplayan bir {fonksiyon|function} yaz.
+449	3 nokta verildiğinde üçgenin geçerli olup olmadığını {kontrol eden|check+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+450	Verilen bir {karakter dizisi|string} {değerleri|value+lArI} {listesinden|list+(s)I(n)DAn} belirtilen {uzunluktaki|length+DAkI} {karakter dizilerini|string+lArI(n)I} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+451	{Düzenli ifade|regex} kullanarak verilen {karakter dizisindeki|string+DAkI} tüm {boşlukları|whitespace+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+452	Verilen tutarda zarar varsa zarar miktarını, yoksa None {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+453	Bir sayının çift {çarpanlarının|factor+lArI(n)In} {toplamını|sum+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+454	'z' içeren bir {kelimeyle|word+(y)lA} eşleşen bir {fonksiyon|function} yaz.
+455	Verilen ay numarasının 31 gün içerip içermediğini {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+456	Verilen bir {karakter dizisi|string} {değerleri|value+lArI} {listesindeki|list+(s)I(n)DAkI} {karakter dizilerini|string+lArI(n)I} {ters çeviren|reverse+ eden} bir {fonksiyon|function} yaz.
+457	En küçük {uzunluğa|length+(y)A} sahip {alt listeyi|sublist+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+458	Bir dikdörtgenin alanını bulan bir {fonksiyon|function} yaz.
+459	{Düzenli ifade|regex} kullanarak verilen bir {karakter dizisinden|string+DAn} {büyük harfli|uppercase} {alt dizeleri|substring+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+460	Her {alt listenin|sublist+(n)In} ilk {elemanını|element+(s)I(n)I} alan bir python {fonksiyonu|function+(s)I} yaz.
+461	Verilen bir {karakter dizisindeki|string+DAkI} {büyük harfli|upper case} {karakterleri|character+lArI} {sayan|count+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+462	Verilen bir {listenin|list+(n)In} {elemanlarının|element+lArI(n)In} tüm olası {kombinasyonlarını|combination+lArI(n)I} bulan bir {fonksiyon|function} yaz.
+463	Verilen {dizinin|array+(n)In} çarpımı en büyük olan {alt dizisini|subarray+(s)I(n)I} bulan bir {fonksiyon|function} yaz.
+464	Bir {sözlükteki|dictionary+DAkI} tüm {değerlerin|value+lAr(n)In} aynı olup olmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+465	Verilen bir {sözlükten|dictionary+DAn} boş {öğeleri|item+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+466	Verilen {dizideki|array+DAkI} {tepe elemanını|peak element+(y)I} bulan bir {fonksiyon|function} yaz.
+467	{Onluk|decimal} sayıyı {sekizlik|octal} sayıya {dönüştüren|convert+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+468	Bir {dizinin|array+(n)In} {artan alt dizisindeki|increasing subsequence+(s)I(n)DAkI} sayıları çarparak elde edilen en büyük çarpımı bulan bir {fonksiyon|function} yaz.
+469	En fazla k hisse senedi işleminden elde edilebilecek en büyük kârı bulan bir {fonksiyon|function} yaz.
+470	Verilen {demetlerin|tuple+lAr(n)In} {elemanlarının|element+lArI(n)In} {ikili|pairwise} toplamını bulan bir {fonksiyon|function} yaz.
+471	{Dizi|array} {elemanlarının|element+lArI(n)In} çarpımının n'ye bölümünden {kalanı|remainder+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+472	Verilen {listenin|list+(n)In} {ardışık|consecutive} sayılar içerip içermediğini {kontrol eden|check+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+473	Verilen {demet|tuple} {listesindeki|list+(s)I(n)DAkI} {elemanların|element+lAr(n)In} sıralarından bağımsız olarak {demet|tuple} {kesişimini|intersection+(n)I} bulan bir {fonksiyon|function} yaz.
+474	Bir {karakter dizisindeki|string+DAkI} {karakterleri|character+lArI} {değiştiren|replace+ eden} bir {fonksiyon|function} yaz.
+475	Bir {sayacı|counter+(y)I} {değere|value+(y)A} göre {sıralayan|sort+ eden} bir {fonksiyon|function} yaz.
+476	Verilen bir {dizideki|array+DAkI} en büyük ve en küçük {değerin|value+(n)In} {toplamını|sum+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+477	Verilen {karakter dizisini|string+(y)I} {küçük harfe|lower case+(y)A} {dönüştüren|convert+ eden} bir python {fonksiyonu|function+(s)I} yaz.
+478	Verilen bir {karakter dizisinden|string+DAn} {küçük harfli|lowercase} {alt dizeleri|substring+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+479	Verilen bir sayının ilk {basamağını|digit+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+480	Verilen bir {karakter dizisinde|string+DA} en çok geçen {karakteri|character+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+481	Verilen {kümenin|set+(n)In} {toplamı|sum+(s)I} verilen {toplama|sum+(y)A} eşit olan bir {alt kümesi|subset+(s)I} olup olmadığını belirleyen bir {fonksiyon|function} yaz.
+482	{Düzenli ifade|regex} kullanarak verilen {karakter dizisinde|string+DA} bir {büyük harf|uppercase letter} ve ardından {küçük harflerden|lowercase+ harflerden} oluşan {dizileri|sequence+lArI} bulan bir {fonksiyon|function} yaz.
+483	{Faktöriyeli|factorial+(s)I} x'e bölünebilen ilk doğal sayıyı bulan bir python {fonksiyonu|function+(s)I} yaz.
+484	Verilen iki {demetten|tuple+DAn} eşleşen {demetleri|tuple+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+485	Verilen {dizideki|array+DAkI} en büyük {palindrom|palindrome} sayıyı bulan bir {fonksiyon|function} yaz.
+486	Verilen sayı için binom {olasılığını|probability+(s)I(n)I} hesaplayan bir {fonksiyon|function} yaz.
+487	Bir {demet|tuple} {listesini|list+(s)I(n)I} her {demetteki|tuple+DAkI} son {elemana|element+(y)A} göre artan sırada {sıralayan|sort+ eden} bir {fonksiyon|function} yaz.
+488	Bir beşgenin alanını bulan bir {fonksiyon|function} yaz.
+489	Verilen bir {dizideki|array+DAkI} en büyük {değerin|value+(n)In} {sıklığını|frequency+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+490	Verilen {demet|tuple} {listesindeki|list+(s)I(n)DAkI} {simetrik|symmetric} tüm {çiftleri|pair+lArI} {çıkaran|extract+ eden} bir {fonksiyon|function} yaz.
+491	Geometrik dizi serisinin {toplamını|sum+(s)I(n)I} bulan bir {fonksiyon|function} yaz.
+492	{İkili arama|binary search} kullanarak verilen {dizide|array+DA} bir {elemanı|element+(y)I} {arayan|search+ eden} bir {fonksiyon|function} yaz.
+493	{Fonksiyonun|function+(n)In} x, y nokta {koordinatlarından|coordinate+lArI(n)DAn} oluşan 6 {demet|tuple} içeren {listelerden|list+lArDAn} oluşan bir {liste|list} {döndürdüğü|return+ ettiği} bir altıgen {koordinat|coordinate} {ızgarasını|grid+(y)I} hesaplayan bir {fonksiyon|function} yaz.
+494	Verilen {ikili|binary} {demeti|tuple+(y)I} {tam sayıya|integer+(y)A} {dönüştüren|convert+ eden} bir {fonksiyon|function} yaz.
+495	{Düzenli ifade|regex} kullanarak verilen bir {karakter dizisinden|string+DAn} {küçük harfli|lowercase} {alt dizeleri|substring+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+496	{Yığın kuyruğu|heap queue} {algoritmasını|algorithm+(s)I(n)I} kullanarak verilen bir sayı {listesinden|list+(s)I(n)DAn} en küçük {tam sayıları|integer+lArI} bulan bir {fonksiyon|function} yaz.
+497	Bir koninin yüzey alanını bulan bir {fonksiyon|function} yaz.
+498	İki pozitif {tam sayının|integer+(n)In} {EBOB'unu|gcd+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+499	Bir çemberin çapını bulan bir {fonksiyon|function} yaz.
+500	Verilen {listenin|list+(n)In} tüm {elemanlarını|element+lArI(n)I} bir {karakter dizisinde|string+DA} {birleştiren|concatenate+ eden} bir {fonksiyon|function} yaz.
+501	Verilen bir {çiftteki|pair+DAkI} iki sayının ortak bölenini bulan bir python {fonksiyonu|function+(s)I} yaz.
+502	İki sayının bölümünden {kalanı|remainder+(y)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+503	Verilen bir {listenin|list+(n)In} {ardışık|consecutive} sayılarını toplayan bir {fonksiyon|function} yaz.
+504	İlk n doğal sayının küplerinin {toplamını|sum+(s)I(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+505	Verilen {dizideki|array+DAkI} tüm sıfırları sona {taşıyan|move+ eden} bir {fonksiyon|function} yaz.
+506	Verilen p(n, k) için {permütasyon|permutation} katsayısını hesaplayan bir {fonksiyon|function} yaz.
+507	Verilen bir {listeden|list+DAn} belirli {kelimeleri|word+lArI} {kaldıran|remove+ eden} bir {fonksiyon|function} yaz.
+508	Verilen iki {liste|list} arasındaki ortak {elemanların|element+lAr(n)In} aynı {sırada|order+DA} olup olmadığını {kontrol eden|check+ eden} bir {fonksiyon|function} yaz.
+509	Verilen bir tek sayıya kadar olan tek sayıların {ortalamasını|average+(n)I} bulan bir python {fonksiyonu|function+(s)I} yaz.
+510	Verilen negatif olmayan {dizi|array} için çarpımı k'dan küçük olan {alt dizilerin|subsequence+lAr(n)In} sayısını bulan bir {fonksiyon|function} yaz.

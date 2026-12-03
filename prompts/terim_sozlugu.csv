@@ -1,0 +1,368 @@
+﻿en_terim,turkce_okunus_ek_uyumu_icin,tier
+argument,argümınt,1
+array,ırey,1
+character,kerektır,1
+check,çek,1
+class,klas,1
+code,kod,1
+count,kaunt,1
+default,difolt,1
+dictionary,dikşıneri,1
+edge case,ec keys,1
+element,eliment,1
+file,fayl,1
+function,fankşın,1
+hash,heş,1
+index,indeks,1
+input,input,1
+integer,intıcır,1
+key,ki,1
+list,list,1
+loop,lup,1
+method,metıd,1
+node,nod,1
+object,obcekt,1
+output,autput,1
+parameter,pıremitır,1
+queue,kyu,1
+regex,regeks,1
+return,ritörn,1
+set,set,1
+sort,sort,1
+stack,stek,1
+string,string,1
+substring,sabstring,1
+sum,sam,1
+test case,test keys,1
+tree,tri,1
+tuple,tapıl,1
+value,velyu,1
+variable,veriıbıl,1
+absolute,absılut,2
+account,ıkaunt,2
+addition,ıdişın,2
+adverb,edvörb,2
+aggregate,egrigıt,2
+algebra operation,elcıbra opıreyşın,2
+algorithm,algoritım,2
+alphabet,alfabet,2
+alphabetical character,alfabetikıl kerektır,2
+alphanumeric,alfanümerik,2
+alternating,oltırneyting,2
+append,ıpend,2
+ascending order,ısending ordır,2
+ascii,aski,2
+ascii code,aski kod,2
+average,evırıc,2
+balance,belıns,2
+base,beys,2
+binary,baynıri,2
+binary format,baynıri format,2
+binary representation,baynıri reprizenteyşın,2
+binary search,baynıri sörç,2
+binary string,baynıri string,2
+binary tree,baynıri tri,2
+bit,bit,2
+bitonic,baytonik,2
+bitwise xor,bitvayz eksor,2
+boolean,buliın,2
+brace,breys,2
+bracket,brekıt,2
+branch,brenç,2
+bucket,baket,2
+capacity,kıpesiti,2
+case,keys,2
+case sensitive,keys sensitiv,2
+ceiling,siling,2
+cell,sel,2
+chain,çeyn,2
+char,çar,2
+circular shift,sörkyulır şift,2
+class name,klas neym,2
+closing bracket,klouzing brekıt,2
+coefficient,koefişınt,2
+collatz sequence,kolats sikuıns,2
+collision,kılijın,2
+colon,kolın,2
+column,kolım,2
+comb sort,kom sort,2
+combination,kombineyşın,2
+comma,koma,2
+common element,komın eliment,2
+concatenate,konketıneyt,2
+concatenation,konketıneyşın,2
+condition,kındişın,2
+consecutive,kınsekyutiv,2
+consonant,konsınınt,2
+constraint,kınstreynt,2
+content,kontent,2
+contiguous subarray,kıntigyuıs sabırey,2
+conversion,kınvörjın,2
+convert,konvört,2
+coordinate,koordinıt,2
+copy,kopi,2
+counter,kauntır,2
+counting sort,kaunting sort,2
+cube,kyub,2
+custom value,kastım velyu,2
+data,deyta,2
+data type,deyta tayp,2
+dataset,deytaset,2
+date,deyt,2
+date string,deyt string,2
+decimal,desimıl,2
+decimal part,desimıl part,2
+decimal point,desimıl point,2
+decimal value,desimıl velyu,2
+decode,dikod,2
+decoded string,dikodıd string,2
+decrypt,dikript,2
+delete,dilit,2
+delimiter,dilimitır,2
+denominator,dinominatır,2
+depth,dept,2
+derivative,dirivıtiv,2
+descending order,disending ordır,2
+deviation,diviyeyşın,2
+digit,dicit,2
+direction,dayrekşın,2
+distinct,distinkt,2
+division,divijın,2
+dot,dot,2
+duplicate,dupliket,2
+edge,ec,2
+edit,edit,2
+efficiently,efişıntli,2
+encode,enkod,2
+encoded string,enkodıd string,2
+encrypt,enkript,2
+entry,entri,2
+evaluate,ivolyueyt,2
+evaluation,ivolyueyşın,2
+even,iven,2
+exchange,ekseynç,2
+exponentiation,ekspounenşieyşın,2
+expression,ikspreşın,2
+extension,ekstenşın,2
+extra,ekstra,2
+extract,ekstrakt,2
+factor,fektır,2
+factorial,fektoriıl,2
+factorization,fektırizeyşın,2
+fibonacci,fibonaçi,2
+fibonacci number,fibonaçi nambır,2
+file name,fayl neym,2
+filter,filtır,2
+flatten,fletın,2
+flip,flip,2
+float,flout,2
+floating point,floating point,2
+floating point number,floating point nambır,2
+floor,flor,2
+floor division,flor divijın,2
+format,format,2
+fraction,frekşın,2
+frequency,frikuınsi,2
+gcd,cisidi,2
+generate,cenıreyt,2
+grade,greyd,2
+greater than,greytır den,2
+greatest common divisor,greytıst komın divaysır,2
+grid,grid,2
+group,grup,2
+guess,ges,2
+hamming distance,hemming distıns,2
+heap,hip,2
+heap queue,hip kyu,2
+heterogeneous,hetırocinyıs,2
+hexadecimal,heksıdesimıl,2
+hexadecimal digit,heksıdesimıl dicit,2
+histogram,histogram,2
+implement,implimınt,2
+increasing subsequence,inkrising sabsikuıns,2
+increment,inkrımınt,2
+inner list,innır list,2
+insert,insört,2
+intersection,intırsekşın,2
+interval,intırvıl,2
+inversion,invörjın,2
+item,aytım,2
+iterator,itıreytır,2
+key-value pair,ki velyu per,2
+lambda function,lambda fankşın,2
+lcm,elsiem,2
+legend,lecınd,2
+length,lengt,2
+letter,letır,2
+letter grade,letır greyd,2
+level,levıl,2
+lexicographical order,leksikografikıl ordır,2
+lexicographically,leksikografikli,2
+linear transform,liniır transform,2
+list item,list aytım,2
+literal,litırıl,2
+load,lod,2
+lower case,lovır keys,2
+lower-case letter,lovır keys letır,2
+lowercase,lovırkeys,2
+magnitude,magnitud,2
+majority element,mıcoriti eliment,2
+map,mep,2
+matrix,meytriks,2
+maximize,maksimayz,2
+md5 hash,em di fayv heş,2
+mean,min,2
+mean absolute deviation,min absılut diviyeyşın,2
+median,midiın,2
+merge,mörc,2
+merge sort,mörc sort,2
+message,mesıc,2
+missing,mising,2
+modular inverse,modyulır invörs,2
+module,modül,2
+modulo,modülo,2
+monotonic,monotonik,2
+most significant bit,most signifikınt bit,2
+move,muv,2
+multiplication,maltıplikeyşın,2
+natural number,neçırıl nambır,2
+negative,negıtiv,2
+neighbor,neybır,2
+nested,nestıd,2
+nested dictionary,nestıd dikşıneri,2
+nested list,nestıd list,2
+nesting,nesting,2
+non-decreasing order,nan dikrising ordır,2
+note,not,2
+number,nambır,2
+numerator,nümıreytır,2
+numeric,nümerik,2
+occurrence,ıkörıns,2
+octal,oktıl,2
+odd,od,2
+opening bracket,oupıning brekıt,2
+operand,opırend,2
+operation,opıreyşın,2
+operator,opıreytır,2
+order,ordır,2
+ordered,ordırd,2
+ordered version,ordırd vörjın,2
+overlapping,ovırleping,2
+pair,per,2
+pairwise,perveyz,2
+palindrome,palindrom,2
+palindromic,palindromik,2
+pancake sort,penkeyk sort,2
+parenthesis,pırentısis,2
+parity,periti,2
+parse,pars,2
+path,pet,2
+pattern,patırn,2
+peak element,pik eliment,2
+permutation,pörmyuteyşın,2
+polar,polır,2
+polynomial,polinomiıl,2
+position,pozişın,2
+positive,pozitiv,2
+postfix,postfiks,2
+power,pavır,2
+prefix,prifiks,2
+prefix sum,prifiks sam,2
+prime,praym,2
+prime factor,praym fektır,2
+prime number,praym nambır,2
+print,print,2
+probability,probıbiliti,2
+product,prodakt,2
+punctuation,pankçueyşın,2
+quotient,kuoşınt,2
+radius,reydiıs,2
+range,reync,2
+real number,riıl nambır,2
+record,rekırd,2
+recurrence,rikörıns,2
+recursion,rikörjın,2
+recursive,rikörsiv,2
+remainder,rimeyndır,2
+remove,rimuv,2
+replace,ripleys,2
+representation,reprizenteyşın,2
+restriction,ristrikşın,2
+result,rizalt,2
+result string,rizalt string,2
+reverse,rivörs,2
+right shift,rayt şift,2
+rolling maximum,rouling maksimım,2
+roman numeral,romın nümırıl,2
+rotate,roteyt,2
+rotated,roteytıd,2
+rotation,roteyşın,2
+round,raund,2
+row,rov,2
+rule,rul,2
+run-length encoding,ran lengt enkoding,2
+score,skor,2
+search,sörç,2
+sentence,sentıns,2
+sequence,sikuıns,2
+sequence number,sikuıns nambır,2
+sequential search,sikuınşıl sörç,2
+shell sort,şel sort,2
+shift,şift,2
+sign,sayn,2
+signed digit,saynd dicit,2
+simplify,simplifay,2
+sorted,sortıd,2
+sorted list,sortıd list,2
+space,speys,2
+space-delimited,speys dilimitıd,2
+special character,speşıl kerektır,2
+split,split,2
+square,skuer,2
+square bracket,skuer brekıt,2
+square root,skuer rut,2
+strange sort,streync sort,2
+strength,strent,2
+structure,strakçır,2
+sub-array,sabırey,2
+sub-sequence,sabsikuıns,2
+subarray,sabırey,2
+sublist,sablist,2
+subsequence,sabsikuıns,2
+subset,sabset,2
+subtraction,sıbtrakşın,2
+suffix,safiks,2
+swap,suop,2
+swap case,suop keys,2
+symbol,simbıl,2
+symmetric,simetrik,2
+table,teybıl,2
+task,task,2
+template,templeyt,2
+term,törm,2
+threshold,treşold,2
+toggle,togıl,2
+tribonacci sequence,tribonaçi sikuıns,2
+trim,trim,2
+triple,tripıl,2
+underscore,andırskor,2
+unique,yunik,2
+unit digit,yunit dicit,2
+unset,anset,2
+upper case,apır keys,2
+upper character,apır kerektır,2
+uppercase,apırkeys,2
+uppercase letter,apırkeys letır,2
+url,yuarel,2
+valid,velid,2
+validate,velideyt,2
+variable type,veriıbıl tayp,2
+vector,vektır,2
+vowel,vavıl,2
+vowels,vavıls,2
+weight,veyt,2
+whitespace,vaytspeys,2
+whole number,hol nambır,2
+word,vörd,2
+zero point,ziro point,2
+zip,zip,2

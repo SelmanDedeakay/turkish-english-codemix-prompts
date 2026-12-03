@@ -1,0 +1,111 @@
+### 45.0
+0| Bir kenarın uzunluğu ve yükseklik verildiğinde üçgenin alanını {döndür|return+ et}.
+### 46.0
+0| Fib4 sayı {dizisi|sequence+(s)I}, Fibonacci {dizisine|sequence+(y)A} benzeyen ve şöyle tanımlanan bir {dizidir|sequence+DIr}:
+6| Lütfen fib4 sayı {dizisinin|sequence+(n)In} n'inci {elemanını|element+(s)I(n)I} {verimli şekilde|efficiently} hesaplayan bir {fonksiyon|function} yaz. {Özyineleme|recursion} kullanma.
+### 47.0
+0| l {listesindeki|list+(s)I(n)DAkI} {elemanların|element+lAr(n)In} {medyanını|median+(n)I} {döndür|return+ et}.
+### 48.0
+1| Verilen {karakter dizisinin|string+(n)In} bir {palindrom|palindrome} olup olmadığını {kontrol eder|check+ eder}
+### 49.0
+0| 2^n {mod|modulo} p {değerini|value+(y)I} {döndür|return+ et} ({sayısal|numeric} hatalara dikkat et).
+### 50.0
+1| Her {karakteri|character+(y)I} {alfabede|alphabet+DA} 5 {kaydırarak|shift+ ederek} {kodlanmış|encode+ edilmiş} {karakter dizisini|string+(y)I} {döndürür|return+ eder}.
+### 50.1
+1| {Girdi|input} olarak encode_shift {fonksiyonuyla|function+(y)lA} {kodlanmış|encode+ edilmiş} bir {karakter dizisi|string} alır. {Kodu çözülmüş|decoded string} {karakter dizisini|string+(y)I} {döndürür|return+ eder}.
+### 51.0
+1| remove_vowels, bir {karakter dizisi|string} alıp {sesli harfleri|vowel+lArI} olmayan bir {karakter dizisi|string} {döndüren|return+ eden} bir {fonksiyondur|function+DIr}.
+### 52.0
+0| l {listesindeki|list+(s)I(n)DAkI} tüm sayılar t {eşiğinin|threshold+(n)In} altındaysa True {döndür|return+ et}.
+### 53.0
+0| İki sayıyı, x ve y'yi topla
+### 54.0
+1| İki {kelimenin|word+(n)In} aynı {karakterlere|character+lAr(y)A} sahip olup olmadığını {kontrol et|check+ et}.
+### 55.0
+0| n'inci {Fibonacci sayısını|fibonacci number+(n)I} {döndür|return+ et}.
+### 56.0
+0| brackets, "<" ve ">" {karakterlerinden|character+lArI(n)DAn} oluşan bir {karakter dizisidir|string+DIr}.
+1| Her {açılan parantezin|opening bracket+(n)In} karşılık gelen bir {kapanan parantezi|closing bracket+(s)I} varsa True {döndür|return+ et}.
+### 57.0
+0| {Liste|list} {elemanları|element+lArI} {monoton|monotonic} olarak artıyor ya da azalıyorsa True {döndür|return+ et}.
+### 58.0
+0| İki {liste|list} için {sıralanmış|sorted} ve {benzersiz|unique} {ortak elemanları|common element+lArI} {döndür|return+ et}.
+### 59.0
+0| n'nin en büyük {asal çarpanını|prime factor+(n)I} {döndür|return+ et}. n > 1 olduğunu ve {asal|prime} olmadığını varsay.
+### 60.0
+0| sum_to_n, 1'den n'ye kadar olan sayıları toplayan bir {fonksiyondur|function+DIr}.
+### 61.0
+0| brackets, "(" ve ")" {karakterlerinden|character+lArI(n)DAn} oluşan bir {karakter dizisidir|string+DIr}.
+1| Her {açılan parantezin|opening bracket+(n)In} karşılık gelen bir {kapanan parantezi|closing bracket+(s)I} varsa True {döndür|return+ et}.
+### 62.0
+0| xs bir {polinomun|polynomial+(n)In} {katsayılarını|coefficient+lArI(n)I} temsil eder.
+2| Bu {polinomun|polynomial+(n)In} {türevini|derivative+(n)I} aynı biçimde {döndür|return+ et}.
+### 63.0
+0| FibFib sayı {dizisi|sequence+(s)I}, Fibonacci {dizisine|sequence+(y)A} benzeyen ve şöyle tanımlanan bir {dizidir|sequence+DIr}:
+5| Lütfen fibfib sayı {dizisinin|sequence+(n)In} n'inci {elemanını|element+(s)I(n)I} {verimli şekilde|efficiently} hesaplayan bir {fonksiyon|function} yaz.
+### 64.0
+1| Daha fazla {test durumu|test case} ekle.
+### 64.1
+0| {Girdi|input} olarak bir {kelimeyi|word+(y)I} temsil eden bir {karakter dizisi|string} alan ve
+1| bu {karakter dizisindeki|string+DAkI} {sesli harflerin|vowel+lAr(n)In} sayısını {döndüren|return+ eden} vowels_count adlı bir {fonksiyon|function} yaz.
+2| Bu durumda {sesli harfler|vowel+lAr} 'a', 'e', 'i', 'o', 'u'dur. Burada 'y' de bir
+3| {sesli harftir|vowel+DIr}, ancak yalnızca verilen {kelimenin|word+(n)In} sonundaysa.
+5| Örnek:
+### 65.0
+0| x {tam sayısının|integer+(s)I(n)In} {basamaklarını|digit+lArI(n)I} {dairesel olarak kaydır|circular shift+ et}, {basamakları|digit+lArI} shift kadar sağa kaydır
+1| ve {sonucu|result+(y)I} bir {karakter dizisi|string} olarak {döndür|return+ et}.
+2| shift > {basamak|digit} sayısıysa {basamakları|digit+lArI} ters çevrilmiş olarak {döndür|return+ et}.
+### 66.0
+0| {Görev|task}
+1| {Girdi|input} olarak bir {karakter dizisi|string} alan ve yalnızca {büyük harfli karakterlerin|upper character+lAr(n)In}
+2| {ASCII kodlarının|ascii code+lArI(n)In} {toplamını|sum+(s)I(n)I} {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+4| Örnekler:
+### 67.0
+1| Bu {görevde|task+DA}, bir meyve sepetine dağıtılmış elma ve portakal sayısını temsil eden
+2| bir {karakter dizisi|string} verilecek; bu sepette
+3| elma, portakal ve mango vardır. Portakal ve elmaların toplam sayısını temsil eden {karakter dizisi|string}
+4| ve sepetteki toplam meyve sayısını temsil eden bir {tam sayı|integer} verildiğinde,
+5| sepetteki mango sayısını {döndür|return+ et}.
+6| örneğin:
+### 68.0
+1| "Negatif olmayan {tam sayı|integer} {düğümleri|node+lArI} olan bir {ağacın|tree+(n)In} bir {dalını|branch+(n)I} temsil eden bir {dizi|array} verildiğinde
+2| görevin {düğümlerden|node+lArDAn} birini koparıp {döndürmek|return+ etmek}.
+3| Koparılan {düğüm|node}, en küçük çift {değere|value+(y)A} sahip {düğüm|node} olmalıdır.
+4| Aynı en küçük çift {değere|value+(y)A} sahip birden fazla {düğüm|node} bulunursa en küçük {indekse|index+(y)A} sahip {düğümü|node+(y)I} {döndür|return+ et}.
+6| Koparılan {düğüm|node} bir {liste|list} içinde, [ smalest_value, its index ] biçiminde {döndürülmelidir|return+ edilmelidir},
+7| Hiç çift {değer|value} yoksa ya da verilen {dizi|array} boşsa [] {döndür|return+ et}.
+9| Örnek 1:
+10| {Girdi|input}: [4,2,3]
+11| {Çıktı|output}: [2, 1]
+12| Açıklama: 2 en küçük çift {değere|value+(y)A} sahip ve 2 en küçük {indekse|index+(y)A} sahip.
+14| Örnek 2:
+15| {Girdi|input}: [1,2,3]
+16| {Çıktı|output}: [2, 1]
+17| Açıklama: 2 en küçük çift {değere|value+(y)A} sahip ve 2 en küçük {indekse|index+(y)A} sahip.
+19| Örnek 3:
+20| {Girdi|input}: []
+21| {Çıktı|output}: []
+23| Örnek 4:
+24| {Girdi|input}: [5, 0, 3, 0, 4, 2]
+25| {Çıktı|output}: [0, 1]
+26| Açıklama: 0 en küçük {değerdir|value+DIr}, ancak iki sıfır var,
+27| bu yüzden en küçük {indekse|index+(y)A} sahip olan ilk sıfırı seçeceğiz.
+29| {Kısıtlar|constraint+lAr}:
+### 69.0
+1| Pozitif {tam sayılardan|integer+lArDAn} oluşan boş olmayan bir {liste|list} veriliyor. Sıfırdan büyük olan ve
+2| {sıklığı|frequency+(s)I} {tam sayının|integer+(n)In} kendi {değerinden|value+(s)I(n)DAn} büyük ya da eşit olan en büyük {tam sayıyı|integer+(y)I} {döndür|return+ et}.
+3| Bir {tam sayının|integer+(n)In} {sıklığı|frequency+(s)I}, {listede|list+DA} kaç kez geçtiğidir.
+4| Böyle bir {değer|value} yoksa -1 {döndür|return+ et}.
+5| Örnekler:
+### 70.0
+1| Bir {tam sayı|integer} {listesi|list+(s)I} verildiğinde, {listeyi|list+(y)I} tuhaf bir {sırada|order+DA} {döndür|return+ et}.
+2| Tuhaf {sıralama|sort}, en küçük {değerle|value+(y)lA} başlayıp,
+3| sonra kalan {tam sayıların|integer+lAr(n)In} en büyüğüyle, sonra en küçüğüyle devam etmektir.
+5| Örnekler:
+### 71.0
+1| Bir üçgenin üç kenarının {uzunlukları|length+lArI} veriliyor. Üç kenar geçerli bir üçgen oluşturuyorsa
+2| üçgenin alanını 2 {ondalık basamağa|decimal point+(y)A} {yuvarlanmış|round+ edilmiş} olarak {döndür|return+ et}.
+3| Aksi halde -1 {döndür|return+ et}
+4| Herhangi iki kenarın {toplamı|sum+(s)I} üçüncü kenardan büyükse
+5| üç kenar geçerli bir üçgen oluşturur.
+6| Örnek:

@@ -1,0 +1,4 @@
+﻿dataset,tasks,mean_terms_per_task,tasks_without_terms,mean_max_CMI,median_max_CMI,reach_≥10,reach_≥20,reach_≥30,tasks_in_all_4_ranges
+humaneval,164,9.6,2,32.57,33.33,160,145,102,82
+mbpp,500,3.42,0,30.98,33.33,491,381,290,153
+all,664,4.94,2,31.37,33.33,651,526,392,235

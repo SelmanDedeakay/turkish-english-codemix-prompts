@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+title: "Turkish-English Code-Mixed Prompts for Code Generation: Replication Package"
+authors:
+  - family-names: "Dedeakayoğulları"
+    given-names: "Selman"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0009-0008-6496-2109"
+  - family-names: "Korkmaz"
+    given-names: "Özgen"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0003-4359-5692"
+  - family-names: "Çifçi"
+    given-names: "Mehmet Akif"
+    affiliation: "Bandırma Onyedi Eylül University"
+    orcid: "https://orcid.org/0000-0002-6439-8826"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/SelmanDedeakay/turkish-english-codemix-prompts"
+keywords: [code-mixing, Turkish, large language models, code generation, prompt engineering]
+preferred-citation:
+  type: article
+  title: "The Effect of Turkish-English Code-Mixed Prompts on the Performance of Large Language Models"
+  authors:
+    - family-names: "Dedeakayoğulları"
+      given-names: "Selman"
+    - family-names: "Korkmaz"
+      given-names: "Özgen"
+    - family-names: "Çifçi"
+      given-names: "Mehmet Akif"
+  year: 2026

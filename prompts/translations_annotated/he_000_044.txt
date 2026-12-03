@@ -1,0 +1,153 @@
+### 0.0
+0| Verilen sayı {listesinde|list+(s)I(n)DA}, birbirine verilen {eşik değerinden|threshold+DAn} daha yakın iki sayı olup olmadığını
+1| {kontrol et|check+ et}.
+### 1.0
+0| Bu {fonksiyonun|function+(n)In} {girdisi|input+(s)I}, birden fazla {iç içe|nested} {parantez|parenthesis} {grubu|group+(y)I} içeren bir {karakter dizisidir|string+DIr}. Amacın
+1| bu {grupları|group+lArI} ayrı {karakter dizilerine|string+lAr(y)A} ayırmak ve bunların {listesini|list+(s)I(n)I} {döndürmek|return+ etmek}.
+2| Ayrı {gruplar|group+lAr} dengelidir (her açılan {parantez|brace} düzgün şekilde kapanır) ve birbirinin içinde {iç içe|nested} değildir.
+3| {Girdi|input} {karakter dizisindeki|string+DAkI} tüm {boşlukları|space+lArI} yok say.
+### 2.0
+0| Pozitif bir {ondalıklı sayı|floating point number} verildiğinde, bu sayı
+1| bir tam sayı kısmına (verilen sayıdan küçük en büyük {tam sayı|integer}) ve ondalık kısma
+2| (her zaman 1'den küçük olan kalan kısım) ayrıştırılabilir.
+4| Sayının {ondalık kısmını|decimal part+(s)I(n)I} {döndür|return+ et}.
+### 3.0
+0| Sıfır bakiyeyle başlayan bir banka {hesabındaki|account+DAkI} para yatırma ve çekme {işlemlerinin|operation+lArI(n)In} bir {listesi|list+(s)I} veriliyor.
+1| Görevin, herhangi bir noktada hesap bakiyesinin sıfırın altına düşüp düşmediğini tespit etmek; düşerse
+2| o noktada {fonksiyon|function} True {döndürmeli|return+ etmeli}. Aksi halde False {döndürmeli|return+ etmeli}.
+### 4.0
+0| Verilen bir {girdi|input} sayı {listesi|list+(s)I} için, bu {veri kümesinin|dataset+(n)In} ortalaması etrafındaki
+1| {Ortalama Mutlak Sapmayı|mean absolute deviation+(y)I} hesapla.
+2| {Ortalama Mutlak Sapma|mean absolute deviation}, her bir {eleman|element} ile bir merkez nokta (bu durumda ortalama)
+3| arasındaki mutlak farkların {ortalamasıdır|average+DIr}:
+### 5.0
+0| {Girdi|input} {listesi|list+(s)I} `numbers'ın ardışık her iki {elemanı|element+(s)I} arasına bir 'delimeter' sayısı {ekle|insert+ et}
+### 6.0
+0| Bu {fonksiyonun|function+(n)In} {girdisi|input+(s)I}, {boşluklarla|space+lAr(y)lA} ayrılmış birden fazla {iç içe|nested} {parantez|parenthesis} {grubunu|group+(n)I} temsil eden bir {karakter dizisidir|string+DIr}.
+1| Her {grup|group} için {parantezlerin|parenthesis+lAr(n)In} en derin {iç içe geçme|nesting} {düzeyini|level+(s)I(n)I} {çıktı olarak ver|output+ olarak ver}.
+2| Örneğin (()()) en fazla iki {düzey|level} {iç içe geçmeye|nesting+(y)A} sahipken ((())) üç {düzeye|level+(y)A} sahiptir.
+### 7.0
+0| Bir {girdi|input} {karakter dizisi|string} {listesini|list+(s)I(n)I} yalnızca verilen {alt dizeyi|substring+(y)I} içerenler için {filtrele|filter+ et}
+### 8.0
+0| Verilen bir {tam sayı|integer} {listesi|list+(s)I} için, {listedeki|list+DAkI} tüm {tam sayıların|integer+lAr(n)In} {toplamından|sum+(s)I(n)DAn} ve çarpımından oluşan bir {demet|tuple} {döndür|return+ et}.
+1| Boş {toplam|sum} 0'a, boş çarpım ise 1'e eşit olmalı.
+### 9.0
+0| Verilen bir {tam sayı|integer} {listesinden|list+(s)I(n)DAn}, {dizide|sequence+DA} verilen ana kadar bulunan {kayan en büyük|rolling maximum} {elemanların|element+lAr(n)In} {listesini|list+(s)I(n)I}
+1| {oluştur|generate+ et}.
+### 10.0
+0| Verilen {karakter dizisinin|string+(n)In} bir {palindrom|palindrome} olup olmadığını {test et|check+ et}
+### 10.1
+0| Verilen bir {karakter dizisiyle|string+(y)lA} başlayan en kısa {palindromu|palindrome+(y)I} bul.
+1| {Algoritma|algorithm} fikri basit:
+2| - Verilen {karakter dizisinin|string+(n)In} {palindrom|palindrome} olan en uzun {sonekini|postfix+(s)I(n)I} bul.
+3| - {Karakter dizisinin|string+(n)In} sonuna, palindromik {sonekten|suffix+DAn} önce gelen {önekin|prefix+(n)In} tersini {ekle|append+ et}.
+### 11.0
+0| {Girdi|input}, yalnızca 1'ler ve 0'lardan oluşan iki {karakter dizisi|string} a ve b'dir.
+1| Bu {girdiler|input+lAr} üzerinde {ikili|binary} XOR uygula ve {sonucu|result+(y)I} da bir {karakter dizisi|string} olarak {döndür|return+ et}.
+### 12.0
+0| Bir {karakter dizisi|string} {listesinden|list+(s)I(n)DAn} en uzun olanı {döndür|return+ et}. Aynı {uzunlukta|length+DA} birden fazla
+1| {karakter dizisi|string} varsa ilkini {döndür|return+ et}. {Girdi|input} {listesi|list+(s)I} boşsa None {döndür|return+ et}.
+### 13.0
+0| İki {tam sayı|integer} a ve b'nin {en büyük ortak bölenini|greatest common divisor+(s)I(n)I} {döndür|return+ et}
+### 14.0
+0| {Girdi|input} {karakter dizisinin|string+(n)In} en kısadan en uzuna tüm {öneklerinin|prefix+lArI(n)In} {listesini|list+(s)I(n)I} {döndür|return+ et}
+### 15.0
+0| 0'dan başlayıp n dahil n'ye kadar olan sayıları içeren, {boşlukla ayrılmış|space-delimited} bir {karakter dizisi|string} {döndür|return+ et}.
+### 16.0
+0| Bir {karakter dizisi|string} verildiğinde, ({büyük/küçük harf|case} fark etmeksizin) kaç farklı {karakterden|character+DAn} oluştuğunu bul
+### 17.0
+0| Bu {fonksiyonun|function+(n)In} {girdisi|input+(s)I}, özel bir ASCII {biçiminde|format+DA} müzik notalarını temsil eden bir {karakter dizisidir|string+DIr}.
+1| Görevin bu {karakter dizisini|string+(y)I} {ayrıştırmak|parse+ etmek} ve her notanın kaç vuruş sürdüğüne karşılık gelen {tam sayıların|integer+lAr(n)In}
+2| {listesini|list+(s)I(n)I} {döndürmek|return+ etmek}.
+4| İşte bir {açıklama tablosu|legend}:
+5| 'o' - tam nota, dört vuruş sürer
+6| 'o|' - yarım nota, iki vuruş sürer
+7| '.|' - çeyrek nota, bir vuruş sürer
+### 18.0
+0| Verilen bir {alt dizenin|substring+(n)In} orijinal {karakter dizisinde|string+DA} kaç kez bulunabildiğini bul. {Örtüşen|overlapping} durumları da say.
+### 19.0
+0| {Girdi|input}, 'zero'dan 'nine'a kadar sayı adlarından oluşan, {boşlukla ayrılmış|space-delimited} bir {karakter dizisidir|string+DIr}.
+1| Geçerli seçenekler 'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight' ve 'nine'dir.
+2| Sayıları küçükten büyüğe {sıralanmış|sort+ edilmiş} olarak içeren {karakter dizisini|string+(y)I} {döndür|return+ et}
+### 20.0
+0| Verilen bir sayı {listesinden|list+(s)I(n)DAn} (en az iki {uzunluğunda|length+(s)I(n)DA}) birbirine en yakın olan iki sayıyı seç ve
+1| bunları sıralı olarak (küçük sayı, büyük sayı) {döndür|return+ et}.
+### 21.0
+0| Verilen bir sayı {listesine|list+(s)I(n)A} (en az iki {elemanlı|element+lI}), en küçük sayı 0 ve en büyük sayı 1 olacak şekilde
+1| bir {doğrusal dönüşüm|linear transform} uygula
+### 22.0
+0| Verilen herhangi bir python {değerleri|value+lArI} {listesini|list+(s)I(n)I} yalnızca {tam sayılar|integer+lAr} için {filtrele|filter+ et}
+### 23.0
+0| Verilen {karakter dizisinin|string+(n)In} {uzunluğunu|length+(s)I(n)I} {döndür|return+ et}
+### 24.0
+0| Verilen bir n sayısı için, n'yi tam bölen ve n'den küçük olan en büyük sayıyı bul
+### 25.0
+0| Verilen {tam sayının|integer+(n)In} {asal çarpanlarının|prime factor+lArI(n)In} {listesini|list+(s)I(n)I} küçükten büyüğe sırayla {döndür|return+ et}.
+1| Her {çarpan|factor}, {çarpanlara ayırmada|factorization+DA} kaç kez geçiyorsa o kadar kez {listelenmeli|list+lAnmAlI}.
+2| {Girdi|input} sayısı tüm {çarpanların|factor+lAr(n)In} çarpımına eşit olmalı
+### 26.0
+0| Bir {tam sayı|integer} {listesinden|list+(s)I(n)DAn}, birden fazla kez geçen tüm {elemanları|element+lArI} {kaldır|remove+ et}.
+1| Kalan {elemanların|element+lAr(n)In} {sırasını|order+(s)I(n)I} {girdideki|input+DAkI} ile aynı tut.
+### 27.0
+0| Verilen bir {karakter dizisi|string} için {küçük harfli|lowercase} {karakterleri|character+lArI} {büyük harfe|uppercase+(y)A}, {büyük harfleri|uppercase+ harfleri} {küçük harfe|lowercase+(y)A} çevir.
+### 28.0
+0| Bir {karakter dizisi|string} {listesini|list+(s)I(n)I} tek bir {karakter dizisinde|string+DA} {birleştir|concatenate+ et}
+### 29.0
+0| Bir {girdi|input} {karakter dizisi|string} {listesini|list+(s)I(n)I} yalnızca verilen bir {önekle|prefix+(y)lA} başlayanlar için {filtrele|filter+ et}.
+### 30.0
+0| {Listedeki|list+DAkI} yalnızca pozitif sayıları {döndür|return+ et}.
+### 31.0
+0| Verilen sayı {asalsa|prime+ ise} true, değilse false {döndür|return+ et}.
+### 32.0
+1| xs {katsayılarına|coefficient+lArI(n)A} sahip {polinomu|polynomial+(y)I} x noktasında hesaplar.
+2| {=return xs[0] + xs[1] * x + xs[1] * x^2 + .... xs[n] * x^n} {döndürür|return+ eder}
+### 32.1
+0| xs bir {polinomun|polynomial+(n)In} {katsayılarıdır|coefficient+lArIdIr}.
+1| find_zero, poly(x) = 0 olacak şekilde x'i bulur.
+2| find_zero, birden fazla olsa bile yalnızca bir {sıfır noktası|zero point} {döndürür|return+ eder}.
+3| Ayrıca find_zero yalnızca çift sayıda {katsayısı|coefficient+(s)I} olan ve
+4| en büyük {katsayısı|coefficient+(s)I} sıfırdan farklı olan xs {listesini|list+(s)I(n)I} alır, çünkü bu
+5| bir çözümü garanti eder.
+### 33.0
+0| Bu {fonksiyon|function} bir l {listesi|list+(s)I} alır ve öyle bir l' {listesi|list+(s)I} {döndürür|return+ eder} ki
+1| l', üçe bölünemeyen {indekslerde|index+lArDA} l ile aynıdır; üçe bölünebilen {indekslerdeki|index+lArDAkI} {değerleri|value+lArI} ise
+2| l'nin karşılık gelen {indekslerindeki|index+lArI(n)DAkI} {değerlere|value+lAr(y)A} eşittir, ancak {sıralanmıştır|sort+ edilmiştir}.
+### 34.0
+0| Bir {listedeki|list+DAkI} {benzersiz|unique} {elemanları|element+lArI} {sıralı|sorted} olarak {döndür|return+ et}
+### 35.0
+0| {Listedeki|list+DAkI} en büyük {elemanı|element+(y)I} {döndür|return+ et}.
+### 36.0
+0| n'den küçük olup 11'e ya da 13'e bölünebilen {tam sayılarda|integer+lArDA} 7 {rakamının|digit+(n)In} kaç kez geçtiğini {döndür|return+ et}.
+### 37.0
+0| Bu {fonksiyon|function} bir l {listesi|list+(s)I} alır ve öyle bir l' {listesi|list+(s)I} {döndürür|return+ eder} ki
+1| l', tek {indekslerde|index+lArDA} l ile aynıdır; çift {indekslerdeki|index+lArDAkI} {değerleri|value+lArI} ise
+2| l'nin çift {indekslerindeki|index+lArI(n)DAkI} {değerlere|value+lAr(y)A} eşittir, ancak {sıralanmıştır|sort+ edilmiştir}.
+### 38.0
+1| Üçer {karakterlik|character+lIk} {grupları|group+lArI} döngüsel olarak kaydırarak {kodlanmış|encode+ edilmiş} {karakter dizisini|string+(y)I} {döndürür|return+ eder}.
+### 38.1
+1| {Girdi|input} olarak encode_cyclic {fonksiyonuyla|function+(y)lA} {kodlanmış|encode+ edilmiş} bir {karakter dizisi|string} alır. {Kodu çözülmüş|decoded string} {karakter dizisini|string+(y)I} {döndürür|return+ eder}.
+### 39.0
+1| prime_fib, hem Fibonacci sayısı hem de {asal|prime} olan n'inci sayıyı {döndürür|return+ eder}.
+### 40.0
+1| triples_sum_to_zero {girdi|input} olarak bir {tam sayı|integer} {listesi|list+(s)I} alır.
+2| {Listede|list+DA} {toplamı|sum+(s)I} sıfır olan birbirinden farklı üç {eleman|element} varsa True,
+3| aksi halde False {döndürür|return+ eder}.
+### 41.0
+1| Kusursuz biçimde düz ve sonsuz uzunlukta bir yol düşün.
+2| n araba soldan sağa gidiyor; aynı anda, farklı bir n arabalık {grup|set}
+3| sağdan sola gidiyor. İki araba {grubu|set+(s)I} başlangıçta birbirinden çok
+4| uzaktadır. Tüm arabalar aynı hızda hareket eder. Soldan sağa giden bir araba
+5| sağdan sola giden bir arabaya çarptığında iki arabanın çarpıştığı söylenir.
+6| Ancak arabalar son derece sağlam ve güçlüdür; bu yüzden çarpışmamışlar gibi
+7| kendi yörüngelerinde hareket etmeye devam ederler.
+9| Bu {fonksiyon|function} bu tür {çarpışmaların|collision+lAr(n)In} sayısını {çıktı olarak verir|output+ olarak verir}.
+### 42.0
+0| {Elemanları|element+lArI} 1 {artırılmış|increment+ edilmiş} {listeyi|list+(y)I} {döndür|return+ et}.
+### 43.0
+1| pairs_sum_to_zero {girdi|input} olarak bir {tam sayı|integer} {listesi|list+(s)I} alır.
+2| {Listede|list+DA} {toplamı|sum+(s)I} sıfır olan birbirinden farklı iki {eleman|element} varsa True,
+3| aksi halde False {döndürür|return+ eder}.
+### 44.0
+0| {Girdi|input} sayısı x'in {sayı tabanını|base+(s)I(n)I} base'e değiştir.
+1| {Dönüşümden|conversion+DAn} sonraki {karakter dizisi|string} {gösterimini|representation+(n)I} {döndür|return+ et}.
+2| {Taban|base} sayıları 10'dan küçüktür.

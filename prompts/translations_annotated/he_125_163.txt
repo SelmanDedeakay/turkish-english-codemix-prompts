@@ -1,0 +1,299 @@
+### 125.0
+1| {Kelimelerden|word+lArDAn} oluşan bir {karakter dizisi|string} verildiğinde, {boşluklardan|whitespace+lArDAn} {bölünmüş|split+ edilmiş} {kelimelerin|word+lAr(n)In} {listesini|list+(s)I(n)I} {döndür|return+ et}; metinde hiç {boşluk|whitespace} yoksa
+2| {virgüllerden|comma+lArDAn} ',' {bölmelisin|split+ etmelisin}; hiç {virgül|comma} yoksa {alfabede|alphabet+DA} tek {sırada|order+DA} bulunan {küçük harflerin|lower-case letter+lAr(n)In} sayısını {döndürmelisin|return+ etmelisin},
+3| ord('a') = 0, ord('b') = 1, ... ord('z') = 25
+4| Örnekler
+### 126.0
+1| Bir sayı {listesi|list+(s)I} verildiğinde, sayıların {artan sırada|ascending order+DA}
+2| {sıralı|sorted} olup olmadığını {döndür|return+ et}. {Listede|list+DA} aynı sayıdan 1'den fazla {tekrar|duplicate}
+3| varsa False {döndür|return+ et}. Negatif sayı olmadığını ve yalnızca {tam sayılar|integer+lAr} olduğunu varsay.
+5| Örnekler
+### 127.0
+0| Sana iki {aralık|interval} veriliyor,
+1| her {aralık|interval} bir {tam sayı|integer} {çiftidir|pair+DIr}. Örneğin, {aralık|interval} = (start, end) = (1, 2).
+2| Verilen {aralıklar|interval+lAr} kapalıdır, yani (start, end) {aralığı|interval+(y)I}
+3| hem başlangıcı hem de bitişi içerir.
+4| Verilen her {aralık|interval} için başlangıcın bitişten küçük ya da eşit olduğu varsayılır.
+5| Görevin, bu iki {aralığın|interval+(n)In} {kesişiminin|intersection+(n)In} {uzunluğunun|length+(s)I(n)In}
+6| bir {asal sayı|prime number} olup olmadığını belirlemek.
+7| Örneğin, (1, 3), (2, 4) {aralıklarının|interval+lArI(n)In} {kesişimi|intersection+(s)I} (2, 3)'tür,
+8| bunun {uzunluğu|length+(s)I} 1'dir ve 1 bir {asal sayı|prime number} değildir.
+9| {Kesişimin|intersection+(n)In} {uzunluğu|length+(s)I} bir {asal sayıysa|prime number+(y)sA} "YES",
+10| aksi halde "NO" {döndür|return+ et}.
+11| İki {aralık|interval} kesişmiyorsa "NO" {döndür|return+ et}.
+14| [{girdi|input}/{çıktı|output}] örnekleri:
+### 128.0
+1| Sana bir arr {tam sayı|integer} {dizisi|array+(s)I} veriliyor ve {dizideki|array+DAkI} her sayının 1, -1 ya da 0 ile temsil edilen
+2| {işaretlerinin|sign+lArI(n)In} çarpımıyla çarpılmış {tam sayıların|integer+lAr(n)In} {mutlak değerlerinin|magnitude+lArI(n)In}
+3| {toplamını|sum+(s)I(n)I} {döndürmen|return+ etmen} gerekiyor.
+4| {Not|note}: boş arr için None {döndür|return+ et}.
+6| Örnek:
+### 129.0
+1| N {satırlı|row+lI} ve N {sütunlu|column+lI} (N >= 2) bir {ızgara|grid} ve pozitif bir k {tam sayısı|integer+(s)I} verildiğinde,
+2| {ızgaranın|grid+(n)In} her {hücresi|cell+(s)I} bir {değer|value} içerir. [1, N * N] {aralığındaki|range+(s)I(n)DAkI} her {tam sayı|integer}
+3| {ızgaranın|grid+(n)In} {hücrelerinde|cell+lArI(n)DA} tam olarak bir kez görünür.
+5| {Izgarada|grid+DA} k {uzunluğundaki|length+(s)I(n)DAkI} en küçük {yolu|path+(y)I} bulman gerekiyor. Herhangi bir
+6| {hücreden|cell+DAn} başlayabilirsin ve her adımda {komşu|neighbor} {hücrelerden|cell+lArDAn} herhangi birine geçebilirsin,
+7| başka bir deyişle, bulunduğun {hücreyle|cell+(y)lA} bir {kenarı|edge+(y)I} paylaşan {hücrelere|cell+lAr(y)A} gidebilirsin.
+9| k {uzunluğundaki|length+(s)I(n)DAkI} bir {yolun|path+(n)In} tam olarak k {hücreyi|cell+(y)I} ziyaret etmek anlamına geldiğini unutma
+10| (hepsinin farklı olması gerekmez).
+11| {Izgaranın|grid+(n)In} dışına ÇIKAMAZSIN.
+12| A ve B'nin geçtiği {hücrelerdeki|cell+lArDAkI} {değerlerin|value+lAr(n)In} {sıralı|ordered} {listeleri|list+lArI} oluşturulduktan sonra
+13| (bunlara lst_A ve lst_B diyelim), lst_A {sözlük sırasına göre|lexicographically} lst_B'den küçükse
+14| A {yolu|path+(s)I} (k {uzunluğunda|length+DA}) B {yolundan|path+(s)I(n)DAn} (k {uzunluğunda|length+DA}) küçük kabul edilir;
+15| başka bir deyişle, lst_A[i] < lst_B[i] olan ve her j (1 <= j < i) için lst_A[j] = lst_B[j] olan
+16| bir i {tam sayı|integer} {indeksi|index+(s)I} (1 <= i <= k)
+17| vardır.
+18| Cevabın {benzersiz|unique} olduğu garanti edilir.
+19| En küçük {yolun|path+(n)In} geçtiği {hücrelerdeki|cell+lArDAkI} {değerlerin|value+lAr(n)In} {sıralı|ordered} {listesini|list+(s)I(n)I} {döndür|return+ et}.
+21| Örnekler:
+23| {Girdi|input}: grid = [ [1,2,3], [4,5,6], [7,8,9]], k = 3
+24| {Çıktı|output}: [1, 2, 1]
+26| {Girdi|input}: grid = [ [5,9,3], [4,1,6], [7,8,2]], k = 1
+27| {Çıktı|output}: [1]
+### 130.0
+0| Herkes Fibonacci {dizisini|sequence+(y)I} bilir; matematikçiler bu {diziyi|sequence+(y)I} son birkaç yüzyılda
+1| derinlemesine incelemiştir. Ancak insanların bilmediği şey {Tribonacci dizisidir|tribonacci sequence+DIr}.
+2| {Tribonacci dizisi|tribonacci sequence} şu {yineleme bağıntısıyla|recurrence+ ile} tanımlanır:
+4| tri(n) = 1 + n / 2, n çiftse.
+5| tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), n tekse.
+6| Örneğin:
+11| Sana negatif olmayan bir n {tam sayısı|integer+(s)I} veriliyor; {Tribonacci dizisinin|tribonacci sequence+(n)In}
+12| ilk n + 1 sayısından oluşan bir {liste|list} {döndürmen|return+ etmen} gerekiyor.
+13| Örnekler:
+### 131.0
+0| Pozitif bir n {tam sayısı|integer+(s)I} verildiğinde, tek {basamakların|digit+lAr(n)In} çarpımını {döndür|return+ et}.
+1| Tüm {basamaklar|digit+lAr} çiftse 0 {döndür|return+ et}.
+2| Örneğin:
+### 132.0
+1| {Girdi|input} olarak yalnızca {köşeli parantezler|square bracket+lAr} içeren bir {karakter dizisi|string} alan bir {fonksiyon|function} oluştur.
+2| {Fonksiyon|function}, ancak ve ancak {alt dizideki|subsequence+DAkI} en az bir {parantezin|bracket+(n)In} {iç içe|nested} olduğu
+3| geçerli bir {parantez|bracket} {alt dizisi|subsequence+(s)I} varsa True {döndürmelidir|return+ etmelidir}.
+### 133.0
+0| Sana bir sayı {listesi|list+(s)I} veriliyor.
+1| Verilen {listedeki|list+DAkI} sayıların karelerinin {toplamını|sum+(s)I(n)I} {döndürmen|return+ etmen} gerekiyor,
+2| önce {listedeki|list+DAkI} her {elemanı|element+(y)I} yukarı int'e ({tavan|ceiling}) {yuvarla|round+ et}.
+3| Örnekler:
+4| lst = [1,2,3] için {çıktı|output} 14 olmalı
+5| lst = [1,4,9] için {çıktı|output} 98 olmalı
+6| lst = [1,3,5,7] için {çıktı|output} 84 olmalı
+7| lst = [1.4,4.2,0] için {çıktı|output} 29 olmalı
+8| lst = [-2.4,1,1] için {çıktı|output} 6 olmalı
+### 134.0
+1| Verilen bir {karakter dizisinin|string+(n)In} son {karakteri|character+(s)I}
+2| {alfabetik bir karakterse|alphabetical character+(y)sA} ve bir {kelimenin|word+(n)In} parçası
+3| değilse True, aksi halde False {döndüren|return+ eden} bir {fonksiyon|function} oluştur.
+4| {Not|note}: "word", {boşlukla|space+(y)lA} ayrılmış bir {karakter|character} {grubudur|group+DIr}.
+6| Örnekler:
+### 135.0
+0| Kendinden hemen önce gelen {elemandan|element+DAn} büyük ya da eşit olmayan bir {elemanın|element+(n)In}
+1| en büyük {indeksini|index+(s)I(n)I} {döndüren|return+ eden} bir {fonksiyon|function} oluştur. Böyle bir
+2| {eleman|element} yoksa -1 {döndür|return+ et}. Verilen {dizi|array}
+3| {tekrar eden|duplicate} {değerler|value+lAr} içermeyecek.
+5| Örnekler:
+### 136.0
+1| Bir {listedeki|list+DAkI} negatif {tam sayıların|integer+lAr(n)In} en büyüğü 'a' ve pozitif
+2| {tam sayıların|integer+lAr(n)In} en küçüğü 'b' olmak üzere bir (a, b) {demeti|tuple+(y)I}
+3| {döndüren|return+ eden} bir {fonksiyon|function} oluştur.
+4| Negatif ya da pozitif {tam sayı|integer} yoksa onları None olarak {döndür|return+ et}.
+6| Örnekler:
+### 137.0
+1| {Tam sayıları|integer+lArI}, {ondalıklı sayıları|float+lArI} ya da {reel sayıları|real number+lArI} temsil eden {karakter dizilerini|string+lArI(n)I}
+2| alan ve büyük olan {değişkeni|variable+(y)I} verildiği {değişken tipinde|variable type+(n)DA} {döndüren|return+ eden} bir {fonksiyon|function} oluştur.
+3| {Değerler|value+lAr} eşitse None {döndür|return+ et}.
+4| {Not|note}: Bir {reel sayı|real number} {karakter dizisi|string} olarak temsil ediliyorsa {ondalık ayırıcı|floating point} . ya da , olabilir
+### 138.0
+0| Verilen n sayısının tam olarak 4 pozitif çift sayının {toplamı|sum+(s)I} olarak yazılıp yazılamayacağını {değerlendir|evaluate+ et}
+1| Örnek
+### 139.0
+0| Brezilya {faktöriyeli|factorial+(s)I} şöyle tanımlanır:
+2| burada n > 0
+4| Örneğin:
+8| {Fonksiyon|function} {girdi|input} olarak bir {tam sayı|integer} alacak ve bu {tam sayının|integer+(n)In} özel
+9| {faktöriyelini|factorial+(s)I(n)I} {döndürmelidir|return+ etmelidir}.
+### 140.0
+1| Bir text {karakter dizisi|string} verildiğinde, içindeki tüm {boşlukları|space+lArI} {alt çizgiyle|underscore+(y)lA} {değiştir|replace+ et},
+2| ve {karakter dizisinde|string+DA} 2'den fazla {ardışık|consecutive} {boşluk|space} varsa,
+3| tüm {ardışık|consecutive} {boşlukları|space+lArI} - ile {değiştir|replace+ et}
+### 141.0
+0| Bir {dosyanın|file+(n)In} adını temsil eden bir {karakter dizisi|string} alan ve {dosya adı|file name} geçerliyse
+1| 'Yes', aksi halde 'No' {döndüren|return+ eden} bir {fonksiyon|function} oluştur.
+2| Bir {dosya adı|file name}, ancak ve ancak aşağıdaki tüm {koşullar|condition+lAr}
+3| sağlanıyorsa geçerli kabul edilir:
+4| - {Dosya adında|file name+DA} üçten fazla {rakam|digit} ('0'-'9') olmamalıdır.
+5| - {Dosya adı|file name} tam olarak bir {nokta|dot} '.' içerir.
+6| - {Noktadan|dot+DAn} önceki {alt dize|substring} boş olmamalı ve Latin
+7| alfabesinden bir harfle ('a'-'z' ve 'A'-'Z') başlamalıdır.
+8| - {Noktadan|dot+DAn} sonraki {alt dize|substring} şunlardan biri olmalıdır: ['txt', 'exe', 'dll']
+9| Örnekler:
+11| file_name_check("1example.dll") # => 'No' (ad Latin alfabesinden bir harfle başlamalı)
+### 142.0
+1| Bu {fonksiyon|function} bir {tam sayı|integer} {listesi|list+(s)I} alacak. {Listedeki|list+DAkI} tüm {girdiler|entry+lAr} için, {indeksi|index+(s)I} 3'ün katıysa {fonksiyon|function} {tam sayı|integer} {girdisinin|entry+(s)I(n)In}
+2| karesini, {indeksi|index+(s)I} 4'ün katı olup 3'ün katı değilse küpünü alacak. {Fonksiyon|function}, {indeksi|index+(s)I}
+3| 3'ün ya da 4'ün katı olmayan {girdileri|entry+lArI} değiştirmeyecek. Ardından {fonksiyon|function} tüm {girdilerin|entry+lAr(n)In} {toplamını|sum+(s)I(n)I} {döndürecek|return+ edecek}.
+5| Örnekler:
+6| lst = [1,2,3] için {çıktı|output} 6 olmalı
+7| lst = [] için {çıktı|output} 0 olmalı
+8| lst = [-1,-5,2,-1,-5] için {çıktı|output} -126 olmalı
+### 143.0
+1| Sana bir {cümleyi|sentence+(y)I} temsil eden bir {karakter dizisi|string} veriliyor,
+2| {cümle|sentence} {boşlukla|space+(y)lA} ayrılmış bazı {kelimeler|word+lAr} içerir,
+3| ve orijinal {cümledeki|sentence+DAkI} {uzunlukları|length+lArI} {asal sayı|prime number} olan
+4| {kelimeleri|word+lArI} içeren bir {karakter dizisi|string} {döndürmen|return+ etmen} gerekiyor,
+5| yeni {karakter dizisindeki|string+DAkI} {kelimelerin|word+lAr(n)In} {sırası|order+(s)I} orijinaldekiyle aynı olmalıdır.
+7| Örnek 1:
+8| {Girdi|input}: sentence = "This is a test"
+9| {Çıktı|output}: "is"
+11| Örnek 2:
+12| {Girdi|input}: sentence = "lets go for swimming"
+13| {Çıktı|output}: "go for"
+15| {Kısıtlar|constraint+lAr}:
+17| * sentence yalnızca harf içerir
+### 144.0
+0| Görevin, x * n {ifadesini|expression+(y)I} {sadeleştirecek|simplify+ edecek} bir {fonksiyon|function} {gerçeklemek|implement+ etmek}.
+1| x * n bir {tam sayıya|whole number+(y)A} eşitse {fonksiyon|function} True, aksi halde False
+2| {döndürür|return+ eder}. x ve n, bir {kesrin|fraction+(n)In} {karakter dizisi|string} {gösterimidir|representation+DIr} ve şu {biçime|format+(y)A} sahiptir:
+3| <numerator>/<denominator>; burada hem {pay|numerator} hem de {payda|denominator} pozitif {tam sayılardır|whole number+lArDIr}.
+5| x ve n'nin geçerli {kesirler|fraction+lAr} olduğunu ve {paydasının|denominator+(s)I(n)In} sıfır olmadığını varsayabilirsin.
+### 145.0
+1| Verilen {tam sayı|integer} {listesini|list+(s)I(n)I} {basamaklarının|digit+lArI(n)In} {toplamına|sum+(s)I(n)A} göre
+2| {artan sırada|ascending order+DA} {sıralayan|sort+ eden} bir {fonksiyon|function} yaz.
+3| {Not|note}: {basamaklarının|digit+lArI(n)In} {toplamı|sum+(s)I} aynı olan birden fazla {öğe|item} varsa,
+4| onları orijinal {listedeki|list+DAkI} {indekslerine|index+lArI(n)A} göre {sırala|sort+ et}.
+6| Örneğin:
+### 146.0
+0| {Girdi|input} olarak bir sayı {dizisi|array+(s)I} alan ve {dizide|array+DA}
+1| 10'dan büyük olup hem ilk hem de son {basamağı|digit+(s)I} tek (1, 3, 5, 7, 9) olan
+2| {elemanların|element+lAr(n)In} sayısını {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+3| Örneğin:
+### 147.0
+1| Sana pozitif bir n {tam sayısı|integer+(s)I} veriliyor. n {uzunluğunda|length+DA} bir a {tam sayı|integer} {dizisi|array+(s)I} oluşturman gerekiyor.
+2| Her i (1 ≤ i ≤ n) için a[i]'nin {değeri|value+(s)I} = i * i - i + 1.
+3| i < j < k olmak üzere a'nın (a[i], a[j], a[k]) {üçlülerinin|triple+lArI(n)In} sayısını {döndür|return+ et},
+4| öyle ki a[i] + a[j] + a[k] 3'ün katı olsun.
+6| Örnek :
+7| {Girdi|input}: n = 5
+8| {Çıktı|output}: 1
+9| Açıklama:
+11| Geçerli tek {üçlü|triple} (1, 7, 13)'tür.
+### 148.0
+1| Güneş sistemimizde sekiz gezegen vardır: Güneş'e en yakın olanı
+2| Merkür'dür, sonraki Venüs, ardından Dünya, Mars, Jüpiter, Satürn,
+3| Uranüs ve Neptün gelir.
+4| İki gezegen adını planet1 ve planet2 {karakter dizileri|string+lAr(s)I} olarak alan bir {fonksiyon|function} yaz.
+5| {Fonksiyon|function}, yörüngeleri planet1'in yörüngesi ile planet2'nin yörüngesi arasında bulunan
+6| tüm gezegenleri, Güneş'e yakınlığa göre {sıralanmış|sort+ edilmiş} olarak içeren bir {demet|tuple}
+7| {döndürmelidir|return+ etmelidir}.
+8| planet1 ya da planet2 doğru gezegen adları değilse
+9| {fonksiyon|function} boş bir {demet|tuple} {döndürmelidir|return+ etmelidir}.
+10| Örnekler
+### 149.0
+0| {Parametre|parameter} olarak bir {karakter dizisi|string} {listesi|list+(s)I} alan,
+1| içinden tek {uzunluklu|length+lI} {karakter dizilerini|string+lArI(n)I} {silen|delete+ eden},
+2| ve ortaya çıkan {listeyi|list+(y)I} {sıralı|sorted} olarak {döndüren|return+ eden} bir {fonksiyon|function} yaz,
+3| {Liste|list} her zaman bir {karakter dizisi|string} {listesidir|list+(s)IdIr}, asla bir sayı {dizisi|array} değildir,
+4| ve {tekrar eden|duplicate} {elemanlar|element+lAr} içerebilir.
+5| {Listenin|list+(n)In} {sırası|order+(s)I} her {kelimenin|word+(n)In} {uzunluğuna|length+(s)I(n)A} göre artan olmalı ve
+6| {listeyi|list+(y)I} bu {kurala|rule+(y)A} göre {sıralanmış|sort+ edilmiş} olarak {döndürmelisin|return+ etmelisin}.
+7| İki {kelimenin|word+(n)In} {uzunluğu|length+(s)I} aynıysa {listeyi|list+(y)I} alfabetik olarak {sırala|sort+ et}.
+8| {Fonksiyon|function}, {sıralı|sorted} bir {karakter dizisi|string} {listesi|list+(s)I} {döndürmelidir|return+ etmelidir}.
+9| Tüm {kelimelerin|word+lAr(n)In} aynı {uzunlukta|length+DA} olacağını varsayabilirsin.
+10| Örneğin:
+### 150.0
+0| n bir {asal sayıysa|prime number+(y)sA} x'in {değerini|value+(s)I(n)I}, aksi halde y'nin {değerini|value+(s)I(n)I}
+1| {döndürmesi|return+ etmesi} gereken basit bir program.
+3| Örnekler:
+### 151.0
+1| Bir sayı {listesi|list+(s)I} verildiğinde, {listedeki|list+DAkI} tek sayıların karelerinin {toplamını|sum+(s)I(n)I}
+2| {döndür|return+ et}. Negatif olan ya da {tam sayı|integer} olmayan sayıları yok say.
+9| {Girdi|input} {listesi|list+(s)I} boşsa 0 {döndür|return+ et}.
+### 152.0
+0| Sanırım hepimiz uzun zamandır beklenen bir olayın {sonucunun|result+(n)In} nihayet belli olduğu
+1| o anki hissi hatırlıyoruz. O anda yaşadığın duygular ve düşünceler
+2| kesinlikle not almaya ve karşılaştırmaya değer.
+3| Görevin, bir kişinin bir dizi maçın {sonuçlarını|result+lArI(n)I} doğru tahmin edip etmediğini belirlemek.
+4| Sana eşit {uzunlukta|length+DA} iki {dizi|array} veriliyor: {skorlar|score+lAr} ve {tahminler|guess+lAr}; her {indeks|index} bir maçı gösterir.
+5| Her {tahminin|guess+(n)In} ne kadar sapmış olduğunu gösteren aynı {uzunlukta|length+DA} bir {dizi|array} {döndür|return+ et}. Doğru tahmin edildiyse
+6| {değer|value} 0'dır, edilmediyse {değer|value}, {tahmin|guess} ile {skor|score} arasındaki mutlak farktır.
+9| örnek:
+### 153.0
+0| Sana bir {sınıfın|class+(n)In} adı (bir {karakter dizisi|string}) ve bir {uzantı|extension} {listesi|list+(s)I} verilecek.
+1| {Uzantılar|extension+lAr}, {sınıfa|class+(y)A} ek {sınıflar|class+lAr} {yüklemek|load+ etmek} için kullanılacak.
+2| {Uzantının|extension+(n)In} {gücü|strength} şöyledir: CAP, {uzantı|extension} adındaki {büyük harflerin|uppercase+ harflerin}
+3| sayısı, SM ise {uzantı|extension} adındaki {küçük harflerin|lowercase+ harflerin} sayısı olsun;
+4| {güç|strength}, CAP - SM {kesriyle|fraction+(y)lA} verilir.
+5| En güçlü {uzantıyı|extension+(y)I} bulmalı ve şu {biçimde|format+DA} bir {karakter dizisi|string} {döndürmelisin|return+ etmelisin}:
+6| ClassName.StrongestExtensionName.
+7| Aynı {güce|strength+(y)A} sahip iki ya da daha fazla {uzantı|extension} varsa,
+8| {listede|list+DA} önce geleni seçmelisin.
+9| Örneğin, {sınıf|class} olarak "Slices" ve şu {uzantı|extension} {listesi|list+(s)I} verilirse:
+10| ['SErviNGSliCes', 'Cheese', 'StuFfed'], 'SErviNGSliCes' en güçlü {uzantı|extension} olduğu için
+11| 'Slices.SErviNGSliCes' {döndürmelisin|return+ etmelisin}
+12| ({gücü|strength+(s)I} -1'dir).
+13| Örnek:
+### 154.0
+0| Sana 2 {kelime|word} veriliyor. İkinci {kelime|word} ya da onun herhangi bir {döndürmesi|rotation+(s)I} birinci {kelimede|word+DA} bir {alt dize|substring} olarak geçiyorsa True {döndürmen|return+ etmen} gerekiyor
+### 155.0
+0| Bir {tam sayı|integer} verildiğinde, sırasıyla çift ve tek {basamakların|digit+lAr(n)In} sayısını içeren bir {demet|tuple} {döndür|return+ et}.
+2| Örnek:
+### 156.0
+1| Pozitif bir {tam sayı|integer} verildiğinde, onun {Roma rakamı|roman numeral} karşılığını {karakter dizisi|string} olarak elde et,
+2| ve {küçük harfle|lowercase+(y)lA} {döndür|return+ et}.
+3| {Kısıtlamalar|restriction+lAr}: 1 <= num <= 1000
+5| Örnekler:
+### 157.0
+1| Bir üçgenin üç kenarının {uzunlukları|length+lArI} veriliyor. Üç kenar
+2| bir dik üçgen oluşturuyorsa True, aksi halde False {döndür|return+ et}.
+3| Dik üçgen, açılarından biri dik açı ya da
+4| 90 derece olan üçgendir.
+5| Örnek:
+### 158.0
+0| Bir {karakter dizisi|string} {listesi|list+(s)I} alan bir {fonksiyon|function} yaz.
+1| {Liste|list} farklı {kelimeler|word+lAr} içerir. En fazla {benzersiz|unique} {karaktere|character+(y)A}
+2| sahip {kelimeyi|word+(y)I} {döndür|return+ et}. Birden fazla {karakter dizisi|string} en fazla {benzersiz|unique}
+3| {karaktere|character+(y)A} sahipse, {sözlük sırasında|lexicographical order+DA} önce geleni {döndür|return+ et}.
+### 159.0
+1| Aç bir tavşansın ve zaten belirli sayıda havuç yedin,
+2| ama şimdi günün öğünlerini tamamlamak için daha fazla havuç yemen gerekiyor.
+3| [ öğünlerinden sonra yenen toplam havuç sayısı,
+4| öğünlerinden sonra kalan havuç sayısı ] şeklinde bir {dizi|array} {döndürmelisin|return+ etmelisin}
+5| yeterli havuç kalmamışsa kalan tüm havuçları yersin, ama yine de aç kalırsın.
+7| Örnek:
+13| {Değişkenler|variable+lAr}:
+14| @number : {tam sayı|integer}
+15| yediğin havuç sayısı.
+16| @need : {tam sayı|integer}
+17| yemen gereken havuç sayısı.
+18| @remaining : {tam sayı|integer}
+19| stokta kalan havuç sayısı
+21| {Kısıt|constraint}:
+26| İyi eğlenceler :)
+### 160.0
+1| operator ve operand adlı iki {liste|list} veriliyor. Birinci {listede|list+DA} temel {cebir işlemleri|algebra operation+lAr} var,
+2| ikinci {liste|list} ise bir {tam sayı|integer} {listesidir|list+(s)IdIr}. Verilen iki {listeyi|list+(y)I} kullanarak cebirsel
+3| {ifadeyi|expression+(y)I} kur ve bu {ifadenin|expression+(n)In} {değerlendirmesini|evaluation+(n)I} {döndür|return+ et}.
+5| Temel {cebir işlemleri|algebra operation+lAr}:
+6| {Toplama|addition} ( + )
+7| {Çıkarma|subtraction} ( - )
+8| {Çarpma|multiplication} ( * )
+9| {Taban bölme|floor division} ( // )
+10| {Üs alma|exponentiation} ( ** )
+12| Örnek:
+18| {Not|note}:
+19| operator {listesinin|list+(s)I(n)In} {uzunluğu|length+(s)I}, operand {listesinin|list+(s)I(n)In} {uzunluğunun|length+(s)I(n)In} bir eksiğine eşittir.
+20| Operand, negatif olmayan {tam sayılardan|integer+lArDAn} oluşan bir {listedir|list+DIr}.
+21| Operator {listesinde|list+(s)I(n)DA} en az bir {operatör|operator}, operand {listesinde|list+(s)I(n)DA} ise en az iki {işlenen|operand} vardır.
+### 161.0
+0| Sana bir s {karakter dizisi|string} veriliyor.
+1| s[i] bir harfse, {büyük/küçük harf durumunu|case+(s)I(n)I} küçükten büyüğe ya da tersi yönde çevir,
+2| değilse olduğu gibi bırak.
+3| {Karakter dizisi|string} hiç harf içermiyorsa {karakter dizisini|string+(y)I} {ters çevir|reverse+ et}.
+4| {Fonksiyon|function}, ortaya çıkan {karakter dizisini|string+(y)I} {döndürmelidir|return+ etmelidir}.
+5| Örnekler
+### 162.0
+1| 'text' {karakter dizisi|string} verildiğinde, onun {md5 özeti|md5 hash} karşılığı olan {karakter dizisini|string+(y)I} {döndür|return+ et}.
+2| 'text' boş bir {karakter dizisiyse|string+(y)sA} None {döndür|return+ et}.
+### 163.0
+1| İki pozitif {tam sayı|integer} a ve b verildiğinde, a ile b arasındaki çift {rakamları|digit+lArI}
+2| {artan sırada|ascending order+DA} {döndür|return+ et}.
+4| Örneğin:

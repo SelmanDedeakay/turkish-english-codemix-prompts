@@ -1,0 +1,47 @@
+"""Fig. 2 of the paper: outcome of the failed answers (% of answers), (a) for each condition, all models together
+(tables/R6_error_types.csv), and (b) for each model with English and Turkish prompts (results/all_results_long.csv).
+Usage: python fig2_error_types.py (writes fig2_error_types.png)."""
+import os
+import pandas as pd, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+r = pd.read_csv(os.path.join(BASE, "tables", "R6_error_types.csv"), encoding="utf-8-sig").set_index("bin")
+r = r.loc[["EN", "TR", "0–10", "10–20", "20–30", "30+"]]
+d = pd.read_csv(os.path.join(BASE, "results", "all_results_long.csv"), low_memory=False)
+x = d[(d.sys == "en") & (d.set == "main") & d.cond.isin(["EN", "TR"])].copy()
+KEEP = {"AssertionError", "TypeError", "NameError", "SyntaxError", "Timeout", "pass"}
+x["e"] = x.err.where(x.err.isin(KEEP), "OtherRuntimeError")
+m = x.groupby(["m", "cond"]).e.value_counts(normalize=True).mul(100).unstack().fillna(0)
+ORDER = ["Qwen2.5-1.5B", "Qwen2.5-3B", "Qwen2.5-7B", "Qwen2.5-Coder-7B", "Llama-3.2-3B", "Llama-3.1-8B", "Qwen3-4B", "Qwen3-8B", "Gemma-4-E4B", "Turkish-Llama-8B"]
+PARTS = [("AssertionError", "Test failed (AssertionError)", "#1B64BE"), ("TypeError", "TypeError", "#84B9F3"),
+         ("NameError", "NameError", "#00B894"), ("OtherRuntimeError", "Other runtime error", "#F37735"),
+         ("SyntaxError", "Syntax error", "#C44E52"), ("Timeout", "Timeout", "#7F7F7F")]
+plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "font.size": 14})
+fig, (a, b) = plt.subplots(2, 1, figsize=(7.265, 10.0), dpi=200, gridspec_kw={"height_ratios": [6, 21], "hspace": 0.16})
+def bars(ax, rows, ys, labels):
+    left = pd.Series(0.0, index=range(len(rows)))
+    for col, lab, c in PARTS:
+        v = [row.get(col, 0) for row in rows]
+        ax.barh(ys, v, left=left, height=0.72 if ax is a else 0.38, color=c, label=lab if ax is a else None, zorder=2); left += v
+    for y, t in zip(ys, left): ax.text(t + 0.6, y, "%.1f" % t, va="center", fontsize=11)
+    ax.set_xlim(0, 73); ax.grid(axis="x", color="#D9D9D9", lw=0.8, zorder=0); ax.set_axisbelow(True)
+    for s in ("top", "right"): ax.spines[s].set_visible(False)
+rows = [r.loc[i] for i in r.index]; ya = list(range(len(rows)))
+bars(a, rows, ya, None); a.set_yticks(ya); a.set_yticklabels(["EN", "TR", "CMI 0–10", "CMI 10–20", "CMI 20–30", "CMI 30+"]); a.invert_yaxis()
+a.set_title("(a) All models, each condition", loc="left", fontsize=14)
+rows, yb, ticks = [], [], []
+for i, mm in enumerate(ORDER):
+    for j, c in enumerate(["EN", "TR"]):
+        rows.append(m.loc[(mm, c)]); yb.append(i + (j - 0.5) * 0.4)
+bars(b, rows, yb, None)
+b.set_yticks(range(len(ORDER))); b.set_yticklabels(ORDER); b.set_ylim(len(ORDER) - 0.5, -0.5)
+for i in range(len(ORDER)):
+    b.text(-0.6, i - 0.2, "EN", ha="right", va="center", fontsize=9.5, color="#555555"); b.text(-0.6, i + 0.2, "TR", ha="right", va="center", fontsize=9.5, color="#555555")
+    if i: b.axhline(i - 0.5, color="#D9D9D9", lw=0.8, zorder=0)
+b.tick_params(axis="y", pad=24)
+b.set_title("(b) Each model, English (upper) and Turkish (lower) prompts", loc="left", fontsize=14)
+b.set_xlabel("Failed answers (%)")
+fig.legend(loc="upper center", ncol=3, frameon=False, fontsize=11.5, bbox_to_anchor=(0.56, 1.0), columnspacing=1.0, handletextpad=0.4)
+fig.subplots_adjust(left=0.30, right=0.98, top=0.915, bottom=0.06)
+fig.savefig("fig2_error_types.png"); print("saved fig2_error_types.png")

@@ -1,0 +1,224 @@
+### 98.0
+1| Bir s {karakter dizisi|string} verildiğinde, çift {indekslerdeki|index+lArDAkI} {büyük harfli|uppercase} {sesli harflerin|vowel+lAr(n)In} sayısını {say|count+ et}.
+3| Örneğin:
+4| count_upper('aBCdEf') 1 {döndürür|return+ eder}
+5| count_upper('abcdefg') 0 {döndürür|return+ eder}
+6| count_upper('dBBE') 0 {döndürür|return+ eder}
+### 99.0
+1| Bir sayıyı temsil eden bir {değer|value} ({karakter dizisi|string}) alan ve ona en yakın
+2| {tam sayıyı|integer+(y)I} {döndüren|return+ eden} bir {fonksiyon|function} oluştur. Sayı iki {tam sayıya|integer+(y)A}
+3| eşit uzaklıktaysa sıfırdan uzağa doğru {yuvarla|round+ et}.
+5| Örnekler
+11| {Not|note}:
+12| Sıfırdan uzağa {yuvarlamak|round+ etmek}, verilen sayı iki {tam sayıya|integer+(y)A}
+13| eşit uzaklıktaysa {döndürmen|return+ etmen} gerekenin sıfıra
+14| en uzak olan olduğu anlamına gelir. Örneğin closest_integer("14.5")
+15| 15, closest_integer("-14.5") ise -15 {döndürmelidir|return+ etmelidir}.
+### 100.0
+1| Pozitif bir n {tam sayısı|integer+(s)I} verildiğinde, n {seviyeli|level+lI} bir taş yığını yapman gerekiyor.
+2| İlk {seviyede|level+DA} n taş vardır.
+3| Bir sonraki {seviyedeki|level+DAkI} taş sayısı:
+4| - n tekse bir sonraki tek sayıdır.
+5| - n çiftse bir sonraki çift sayıdır.
+6| Her {seviyedeki|level+DAkI} taş sayısını bir {listede|list+DA} {döndür|return+ et}; burada i {indeksindeki|index+(s)I(n)DAkI} {eleman|element}
+7| (i+1)'inci {seviyedeki|level+DAkI} taş sayısını temsil eder.
+9| Örnekler:
+### 101.0
+1| Sana {virgüllerle|comma+lAr(y)lA} ya da {boşluklarla|space+lAr(y)lA} ayrılmış {kelimelerden|word+lArDAn} oluşan bir {karakter dizisi|string} verilecek. Görevin
+2| {karakter dizisini|string+(y)I} {kelimelere|word+lAr(y)A} {bölmek|split+ etmek} ve {kelimelerden|word+lArDAn} oluşan bir {dizi|array} {döndürmek|return+ etmek}.
+4| Örneğin:
+### 102.0
+0| Bu {fonksiyon|function} iki pozitif sayı x ve y alır ve [x, y] {aralığında|range+(s)I(n)DA} (uçlar dahil) bulunan
+1| en büyük çift {tam sayıyı|integer+(y)I} {döndürür|return+ eder}. Böyle bir sayı
+2| yoksa {fonksiyon|function} -1 {döndürmelidir|return+ etmelidir}.
+4| Örneğin:
+### 103.0
+0| Sana iki pozitif {tam sayı|integer} n ve m veriliyor ve görevin n'den m'ye kadar (n ve m dahil) olan
+1| {tam sayıların|integer+lAr(n)In} {ortalamasını|average+(n)I} hesaplamak.
+2| Cevabı en yakın {tam sayıya|integer+(y)A} {yuvarla|round+ et} ve bunu {ikiliye|binary+(y)A} {dönüştür|convert+ et}.
+3| n, m'den büyükse -1 {döndür|return+ et}.
+4| Örnek:
+### 104.0
+0| Pozitif {tam sayılardan|integer+lArDAn} oluşan bir x {listesi|list+(s)I} verildiğinde, hiç çift {basamağı|digit+(s)I} olmayan tüm
+1| {elemanların|element+lAr(n)In} {sıralı|sorted} bir {listesini|list+(s)I(n)I} {döndür|return+ et}.
+3| {Not|note}: {Döndürülen|return+ edilen} {liste|list} artan sırada {sıralanmış|sort+ edilmiş} olmalı.
+5| Örneğin:
+### 105.0
+1| Bir {tam sayı|integer} {dizisi|array+(s)I} verildiğinde, 1 ile 9 arasındaki (uçlar dahil) {tam sayıları|integer+lArI} {sırala|sort+ et},
+2| ortaya çıkan {diziyi|array+(y)I} {ters çevir|reverse+ et}, ardından her {rakamı|digit+(y)I} karşılık gelen adıyla değiştir:
+3| "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine".
+5| Örneğin:
+11| {Dizi|array} boşsa boş bir {dizi|array} {döndür|return+ et}:
+15| {Dizide|array+DA} tuhaf bir sayı varsa onu yok say:
+### 106.0
+0| n'yi {parametre|parameter} olarak alan f {fonksiyonunu|function+(n)I} {gerçekle|implement+ et};
+1| f, n boyutunda bir {liste|list} {döndürür|return+ eder}; i {indeksindeki|index+(s)I(n)DAkI} {elemanın|element+(n)In} {değeri|value+(s)I}, i çiftse i'nin {faktöriyeli|factorial+(s)I},
+2| aksi halde 1'den i'ye kadar olan sayıların {toplamıdır|sum+(s)IdIr}.
+3| i, 1'den başlar.
+4| i'nin {faktöriyeli|factorial+(s)I}, 1'den i'ye kadar olan sayıların çarpımıdır (1 * 2 * ... * i).
+5| Örnek:
+### 107.0
+1| Pozitif bir n {tam sayısı|integer+(s)I} verildiğinde, range(1, n) {aralığına|range+(n)A} (uçlar dahil) düşen çift ve tek
+2| {tam sayı|integer} {palindromlarının|palindrome+lArI(n)In} sayısını içeren bir {demet|tuple} {döndür|return+ et}.
+4| Örnek 1:
+6| {Girdi|input}: 3
+7| {Çıktı|output}: (1, 2)
+8| Açıklama:
+9| {Tam sayı|integer} {palindromları|palindrome+lArI} 1, 2, 3'tür. Bunlardan biri çift, ikisi tektir.
+11| Örnek 2:
+13| {Girdi|input}: 12
+14| {Çıktı|output}: (4, 6)
+15| Açıklama:
+16| {Tam sayı|integer} {palindromları|palindrome+lArI} 1, 2, 3, 4, 5, 6, 7, 8, 9, 11'dir. Bunlardan dördü çift, 6'sı tektir.
+18| {Not|note}:
+20| 2. {döndürülen|return+ edilen} {demet|tuple} sırasıyla çift ve tek {tam sayı|integer} {palindromlarının|palindrome+lArI(n)In} sayısını içerir.
+### 108.0
+1| Bir {tam sayı|integer} {dizisi|array+(s)I} alan ve {basamaklarının|digit+lArI(n)In} {toplamı|sum+(s)I} > 0 olan
+2| {elemanların|element+lAr(n)In} sayısını {döndüren|return+ eden} count_nums adlı bir {fonksiyon|function} yaz.
+3| Bir sayı negatifse ilk {işaretli basamağı|signed digit} negatif olur:
+4| örneğin -123'ün {işaretli basamakları|signed digit+lArI} -1, 2 ve 3'tür.
+### 109.0
+0| N {tam sayıdan|integer+DAn} oluşan bir 'arr' {dizimiz|array+ImIz} var: arr[1], arr[2], ..., arr[N].
+1| {Dizideki|array+DAkI} sayılar rastgele {sıralanmış|sort+ edilmiş} olacak. Görevin, verilen {dizi|array} üzerinde
+2| aşağıdaki {işlemi|operation+(y)I} yaparak {azalmayan sırada|non-decreasing order+DA} {sıralanmış|sort+ edilmiş} bir {dizi|array} elde etmenin
+3| mümkün olup olmadığını belirlemek:
+4| {Sağa kaydırma|right shift} {işlemini|operation+(y)I} istediğin kadar yapabilirsin.
+6| Bir {sağa kaydırma|right shift} {işlemi|operation+(s)I}, {dizinin|array+(n)In} tüm {elemanlarını|element+lArI(n)I} sağ {yönde|direction+DA} bir
+7| {konum|position} kaydırmak demektir. {Dizinin|array+(n)In} son {elemanı|element+(s)I}
+8| {dizideki|array+DAkI} başlangıç {konumuna|position+(y)A}, yani 0'ıncı {indekse|index+(y)A} taşınır.
+10| Yukarıdaki {işlemi|operation+(y)I} yaparak {sıralı|sorted} {diziyi|array+(y)I} elde etmek mümkünse
+11| True, değilse False {döndür|return+ et}.
+12| Verilen {dizi|array} boşsa True {döndür|return+ et}.
+14| {Not|note}: Verilen {listenin|list+(n)In} {benzersiz|unique} {elemanlara|element+lAr(y)A} sahip olduğu garanti edilir.
+16| Örneğin:
+19| Açıklama: 2 {sağa kaydırma|right shift} {işlemi|operation+(s)I} yaparak verilen {dizi|array} için {azalmayan sıra|non-decreasing order}
+20| elde edilebilir.
+22| Açıklama: Verilen {dizi|array} için herhangi bir sayıda {sağa kaydırma|right shift} {işlemi|operation+(s)I}
+23| yaparak {azalmayan sıra|non-decreasing order} elde etmek mümkün değildir.
+### 110.0
+0| Bu problemde, iki sayı {listesi|list+(s)I} alan ve lst1'i yalnızca çift sayılardan oluşan bir {liste|list} yapmak için
+1| aralarında {eleman|element} {değişimi|exchange} yapmanın mümkün olup olmadığını
+2| belirleyen bir {fonksiyon|function} {gerçekleyeceksin|implement+ edeceksin}.
+3| lst1 ile lst2 arasında değiş tokuş edilen {eleman|element} sayısında bir sınır yoktur.
+4| lst1 ile lst2 arasında {eleman|element} değiş tokuşu yaparak
+5| lst1'in tüm {elemanlarını|element+lArI(n)I} çift yapmak mümkünse "YES" {döndür|return+ et}.
+6| Aksi halde "NO" {döndür|return+ et}.
+7| Örneğin:
+10| {Girdi|input} {listelerinin|list+lArI(n)In} boş olmayacağı varsayılmaktadır.
+### 111.0
+0| {Boşlukla|space+(y)lA} ayrılmış {küçük harflerden|lowercase+ harflerden} oluşan bir {karakter dizisi|string} verildiğinde, en çok tekrarlanan harfi
+1| ve karşılık gelen {sayıyı|count+(y)I} içeren bir {sözlük|dictionary} {döndür|return+ et}.
+2| Birden fazla harf aynı sayıda geçiyorsa hepsini {döndür|return+ et}.
+4| Örnek:
+### 112.0
+0| {Görev|task}
+1| Bize iki {karakter dizisi|string} s ve c veriliyor; s'deki, c'deki herhangi bir {karaktere|character+(y)A} eşit olan tüm {karakterleri|character+lArI} {silmen|delete+ etmen}
+2| ve ardından {sonuç karakter dizisinin|result string+(n)In} {palindrom|palindrome} olup olmadığını {kontrol etmen|check+ etmen} gerekiyor.
+3| Bir {karakter dizisi|string} tersten ve düzden aynı okunuyorsa {palindrom|palindrome} olarak adlandırılır.
+4| {Sonuç karakter dizisini|result string+(y)I} ve {kontrol|check} için True/False içeren bir {demet|tuple} {döndürmelisin|return+ etmelisin}.
+5| Örnek
+6| s = "abcde", c = "ae" için {sonuç|result} ('bcd',False) olmalı
+7| s = "abcdef", c = "b" için {sonuç|result} ('acdef',False) olmalı
+8| s = "abcdedcba", c = "ab" için {sonuç|result} ('cdedc',True) olmalı
+### 113.0
+0| Her bir {karakter dizisi|string} yalnızca {rakamlardan|digit+lArDAn} oluşan bir {karakter dizisi|string} {listesi|list+(s)I} verildiğinde, bir {liste|list} {döndür|return+ et}.
+1| {Çıktının|output+(n)In} her i {elemanı|element+(s)I} {="the number of odd elements in the} {=string i of the input."} olmalıdır; burada tüm i'ler
+2| {girdinin|input+(n)In} i'ninci {karakter dizisindeki|string+DAkI} tek {rakamların|digit+lAr(n)In}
+3| sayısıyla değiştirilmelidir.
+### 114.0
+1| nums adlı bir {tam sayı|integer} {dizisi|array+(s)I} verildiğinde, nums'ın boş olmayan herhangi bir {alt dizisinin|sub-array+(n)In}
+2| en küçük {toplamını|sum+(s)I(n)I} bul.
+3| Örnek
+### 115.0
+1| Sana kuyulardan oluşan dikdörtgen bir {ızgara|grid} veriliyor. Her {satır|row} tek bir kuyuyu temsil eder,
+2| ve bir {satırdaki|row+DAkI} her 1, tek bir su birimini temsil eder.
+3| Her kuyunun, içinden su çekmek için kullanılabilecek karşılık gelen bir {kovası|bucket+(s)I} vardır,
+4| ve tüm {kovaların|bucket+lAr(n)In} {kapasitesi|capacity+(s)I} aynıdır.
+5| Görevin {kovaları|bucket+lArI} kullanarak kuyuları boşaltmak.
+6| {Kovaları|bucket+lArI} kaç kez indirmen gerektiğini {çıktı olarak ver|output+ olarak ver}.
+8| Örnek 1:
+9| {Girdi|input}:
+12| {Çıktı|output}: 6
+14| Örnek 2:
+15| {Girdi|input}:
+18| {Çıktı|output}: 5
+20| Örnek 3:
+21| {Girdi|input}:
+24| {Çıktı|output}: 0
+26| {Kısıtlar|constraint+lAr}:
+27| * tüm kuyular aynı {uzunluktadır|length+DAdIr}
+### 116.0
+1| Bu Kata'da, negatif olmayan {tam sayılardan|integer+lArDAn} oluşan bir {diziyi|array+(y)I}
+2| {ikili gösterimlerindeki|binary representation+lArI(n)DAkI} birlerin sayısına göre {artan sırada|ascending order+DA} {sıralaman|sort+ etmen} gerekiyor.
+3| Birlerin sayısı aynıysa {onluk değere|decimal value+(y)A} göre {sırala|sort+ et}.
+5| Şöyle {gerçeklenmelidir|implement+ edilmelidir}:
+### 117.0
+0| Bir s {karakter dizisi|string} ve bir n doğal sayısı verildiğinde, s {karakter dizisindeki|string+DAkI} tam olarak
+1| n {ünsüz|consonant} içeren tüm {kelimelerin|word+lAr(n)In} bir {listesini|list+(s)I(n)I}, bu {kelimelerin|word+lAr(n)In} s {karakter dizisinde|string+DA} göründüğü sırayla
+2| {döndüren|return+ eden} bir {fonksiyon|function} {gerçeklemen|implement+ etmen} isteniyor.
+3| s {karakter dizisi|string} boşsa {fonksiyon|function} boş bir {liste|list} {döndürmelidir|return+ etmelidir}.
+4| {Not|note}: {girdi|input} {karakter dizisinin|string+(n)In} yalnızca harf ve {boşluk|space} içerdiğini varsayabilirsin.
+5| Örnekler:
+### 118.0
+0| Sana bir {kelime|word} veriliyor. Görevin, {kelimenin|word+(n)In} sağ tarafından başlayarak iki {ünsüz|consonant} arasında duran
+1| en yakın {sesli harfi|vowel+(y)I} bulmak ({büyük/küçük harfe duyarlı|case sensitive}).
+3| Baştaki ve sondaki {sesli harfler|vowel+lAr} sayılmaz. Yukarıdaki koşulu sağlayan bir {sesli harf|vowel}
+4| bulamazsan boş {karakter dizisi|string} {döndür|return+ et}.
+6| Verilen {karakter dizisinin|string+(n)In} yalnızca İngilizce harf içerdiğini varsayabilirsin.
+8| Örnek:
+### 119.0
+1| Sana iki {karakter dizisinden|string+DAn} oluşan bir {liste|list} veriliyor; iki {karakter dizisi|string} de yalnızca açık
+2| {parantez|parenthesis} '(' ya da kapalı {parantezden|parenthesis+DAn} ')' oluşur.
+3| Görevin, iki {karakter dizisini|string+(y)I} bir sırayla {birleştirerek|concatenate+ ederek}
+4| ortaya çıkan {karakter dizisinin|string+(n)In} iyi olup olamayacağını {kontrol etmek|check+ etmek}.
+5| Bir S {karakter dizisi|string} ancak ve ancak S'deki tüm {parantezler|parenthesis+lAr}
+6| dengeliyse iyi kabul edilir. Örneğin: '(())()' {karakter dizisi|string} iyidir, ancak
+7| '())' iyi değildir.
+8| İyi bir {karakter dizisi|string} oluşturmanın bir yolu varsa 'Yes', aksi halde 'No' {döndür|return+ et}.
+10| Örnekler:
+### 120.0
+1| Bir arr {tam sayı|integer} {dizisi|array+(s)I} ve pozitif bir k {tam sayısı|integer+(s)I} verildiğinde, arr'daki en büyük k sayıyı içeren
+2| k {uzunluğunda|length+DA} {sıralı|sorted} bir {liste|list} {döndür|return+ et}.
+4| Örnek 1:
+6| {Girdi|input}: arr = [-3, -4, 5], k = 3
+7| {Çıktı|output}: [-4, -3, 5]
+9| Örnek 2:
+11| {Girdi|input}: arr = [4, -4, 4], k = 2
+12| {Çıktı|output}: [4, 4]
+14| Örnek 3:
+16| {Girdi|input}: arr = [-3, 2, 1, 2, -1, -2, 1], k = 1
+17| {Çıktı|output}: [2]
+19| {Not|note}:
+20| 1. {Dizinin|array+(n)In} {uzunluğu|length+(s)I} [1, 1000] {aralığında|range+(s)I(n)DA} olacaktır.
+21| 2. {Dizideki|array+DAkI} {elemanlar|element+lAr} [-1000, 1000] {aralığında|range+(s)I(n)DA} olacaktır.
+### 121.0
+0| Boş olmayan bir {tam sayı|integer} {listesi|list+(s)I} verildiğinde, çift {konumlarda|position+lArDA} bulunan tüm tek {elemanların|element+lAr(n)In} {toplamını|sum+(s)I(n)I} {döndür|return+ et}.
+3| Örnekler
+### 122.0
+1| Boş olmayan bir arr {tam sayı|integer} {dizisi|array+(s)I} ve bir k {tam sayısı|integer+(s)I} verildiğinde,
+2| arr'ın ilk k {elemanı|element+(s)I} arasından en fazla iki {basamaklı|digit+lI} {elemanların|element+lAr(n)In} {toplamını|sum+(s)I(n)I} {döndür|return+ et}.
+4| Örnek:
+6| {Girdi|input}: arr = [111,21,3,4000,5,6,7,8,9], k = 4
+7| {Çıktı|output}: 24 # 21 + 3'ün {toplamı|sum+(s)I}
+9| {Kısıtlar|constraint+lAr}:
+### 123.0
+1| Pozitif bir n {tam sayısı|integer+(s)I} verildiğinde, {Collatz dizisindeki|collatz sequence+(s)I(n)DAkI} tek sayıları içeren {sıralı|sorted} bir {liste|list} {döndür|return+ et}.
+3| Collatz sanısı, matematikte şöyle tanımlanan bir {diziyle|sequence+(y)lA} ilgili bir sanıdır:
+4| herhangi bir pozitif n {tam sayısıyla|integer+(s)I(y)lA} başla. Ardından her {terim|term}
+5| bir önceki {terimden|term+DAn} şöyle elde edilir: önceki {terim|term} çiftse, sonraki {terim|term}
+6| önceki {terimin|term+(n)In} yarısıdır. Önceki {terim|term} tekse, sonraki {terim|term} önceki {terimin|term+(n)In} 3 katının
+7| 1 fazlasıdır. Sanıya göre n'nin {değeri|value+(s)I} ne olursa olsun {dizi|sequence} her zaman 1'e ulaşır.
+9| {Not|note}:
+10| 1. Collatz(1), [1]'dir.
+11| 2. {döndürülen|return+ edilen} {liste|list} artan sırada {sıralanmıştır|sort+ edilmiştir}.
+13| Örneğin:
+14| get_odd_collatz(5) [1, 5] {döndürür|return+ eder} # 5 için {Collatz dizisi|collatz sequence} [5, 16, 8, 4, 2, 1]'dir, bu yüzden tek sayılar yalnızca 1 ve 5'tir.
+### 124.0
+0| Verilen bir {tarih karakter dizisini|date string+(y)I} {doğrulayan|validate+ eden} ve
+1| {tarih|date} geçerliyse True, değilse False {döndüren|return+ eden} bir {fonksiyon|function} yazman gerekiyor.
+2| Aşağıdaki tüm {kurallar|rule+lAr} sağlanıyorsa {tarih|date} geçerlidir:
+3| 1. {Tarih karakter dizisi|date string} boş değildir.
+4| 2. 1,3,5,7,8,10,12. aylar için gün sayısı 1'den az ya da 31'den fazla değildir. 4,6,9,11. aylar için gün sayısı 1'den az ya da 30'dan fazla değildir. 2. ay için ise gün sayısı 1'den az ya da 29'dan fazla değildir.
+5| 3. Ay 1'den az ya da 12'den fazla olmamalıdır.
+6| 4. {Tarih|date} şu {biçimde|format+DA} olmalıdır: mm-dd-yyyy
+8| örneğin:

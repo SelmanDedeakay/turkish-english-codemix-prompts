@@ -1,0 +1,181 @@
+### 72.0
+1| q {nesnesi|object+(s)I} uçacaksa True, aksi halde False {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+2| q {nesnesi|object+(s)I}, dengeliyse ({palindromik|palindromic} bir {listeyse|list+ ise}) ve {elemanlarının|element+lArI(n)In} {toplamı|sum+(s)I} izin verilen en büyük {ağırlık|weight} w'den küçük ya da eşitse uçar.
+4| Örnek:
+6| # 1+2 izin verilen en büyük {ağırlıktan|weight+DAn} küçük, ancak dengeli değil.
+9| # dengeli, ancak 3+2+3 izin verilen en büyük {ağırlıktan|weight+DAn} büyük.
+12| # 3+2+3 izin verilen en büyük {ağırlıktan|weight+DAn} küçük ve dengeli.
+15| # 3 izin verilen en büyük {ağırlıktan|weight+DAn} küçük ve dengeli.
+### 73.0
+1| arr adlı bir {tam sayı|integer} {dizisi|array+(s)I} verildiğinde, {diziyi|array+(y)I} {palindromik|palindromic} yapmak için değiştirilmesi gereken
+2| en az {eleman|element} sayısını bul. {Palindromik|palindromic} bir {dizi|array}, tersten ve düzden aynı okunan
+3| bir {dizidir|array+DIr}. Bir değişiklikte bir {elemanı|element+(y)I} başka herhangi bir {elemanla|element+(y)lA} değiştirebilirsin.
+5| Örneğin:
+### 74.0
+1| İki {karakter dizisi|string} {listesi|list+(s)I} alan ve {listedeki|list+DAkI} tüm {karakter dizilerinin|string+lArI(n)In} toplam {karakter|char} sayısı
+2| diğer {listeden|list+DAn} az olan {listeyi|list+(y)I} {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+4| İki {listenin|list+(n)In} {karakter|char} sayısı aynıysa ilk {listeyi|list+(y)I} {döndür|return+ et}.
+6| Örnekler
+### 75.0
+0| Verilen sayı 3 {asal sayının|prime number+(n)In} {çarpımıysa|multiplication+(y)sA} true,
+1| aksi halde false {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+2| (a)'nın 100'den küçük olduğu bilinmektedir.
+3| Örnek:
+### 76.0
+0| Görevin, bir x sayısı n'nin basit bir {kuvvetiyse|power+(s)I(y)sA} true, diğer durumlarda
+1| false {döndüren|return+ eden} bir {fonksiyon|function} yazmak.
+2| n**int=x ise x, n'nin basit bir {kuvvetidir|power+(s)IdIr}
+3| Örneğin:
+### 77.0
+1| Bir a {tam sayısı|integer+(s)I} alan ve bu {tam sayı|integer} bir {tam sayının|integer+(n)In}
+2| {küpüyse|cube+(y)sA} True {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+3| {Not|note}: {girdinin|input+(n)In} her zaman geçerli olduğunu varsayabilirsin.
+4| Örnekler:
+### 78.0
+0| {Onaltılık|hexadecimal} bir sayıyı {karakter dizisi|string} olarak alan ve {asal|prime} olan
+1| {onaltılık|hexadecimal} {basamakların|digit+lAr(n)In} sayısını {sayan|count+ eden} bir {fonksiyon|function} yazman isteniyor ({asal sayı|prime number}, ya da kısaca {asal|prime},
+2| iki küçük doğal sayının çarpımı olmayan, 1'den büyük
+3| bir doğal sayıdır).
+4| {Onaltılık basamaklar|hexadecimal digit+lAr} 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F'dir.
+5| {Asal sayılar|prime number+lAr} 2, 3, 5, 7, 11, 13, 17,... şeklindedir.
+6| Yani şu {basamakların|digit+lAr(n)In} sayısını belirlemen gerekiyor: 2, 3, 5, 7,
+7| B (={onluk|decimal} 11), D (={onluk|decimal} 13).
+8| {Not|note}: {girdinin|input+(n)In} her zaman doğru ya da boş bir {karakter dizisi|string} olduğunu varsayabilirsin,
+9| ve A,B,C,D,E,F {sembolleri|symbol+lArI} her zaman {büyük harftir|uppercase+DIr}.
+10| Örnekler:
+11| num = "AB" için {çıktı|output} 1 olmalı.
+12| num = "1077E" için {çıktı|output} 2 olmalı.
+13| num = "ABED1A33" için {çıktı|output} 4 olmalı.
+14| num = "123456789ABCDEF0" için {çıktı|output} 6 olmalı.
+15| num = "2020" için {çıktı|output} 2 olmalı.
+### 79.0
+0| Sana {onluk|decimal} biçimde bir sayı verilecek ve görevin bu sayıyı
+1| {ikili biçime|binary format+(y)A} {dönüştürmek|convert+ etmek}. {Fonksiyon|function}, her {karakteri|character+(y)I} bir {ikili|binary}
+2| sayıyı temsil eden bir {karakter dizisi|string} {döndürmeli|return+ etmeli}. {Karakter dizisindeki|string+DAkI} her {karakter|character} '0' ya da '1' olacak.
+4| {Karakter dizisinin|string+(n)In} başında ve sonunda fazladan iki {karakter|character} 'db' bulunacak.
+5| Bu {ekstra|extra} {karakterler|character+lAr} {biçime|format+(y)A} yardımcı olmak için oradadır.
+7| Örnekler:
+### 80.0
+0| Sana bir s {karakter dizisi|string} veriliyor.
+1| Görevin, {karakter dizisinin|string+(n)In} mutlu olup olmadığını {kontrol etmek|check+ etmek}.
+2| Bir {karakter dizisinin|string+(n)In} {uzunluğu|length+(s)I} en az 3 ise ve her 3 {ardışık|consecutive} harf birbirinden farklıysa {karakter dizisi|string} mutludur
+3| Örneğin:
+### 81.0
+0| Dönemin son haftası ve öğretmenin öğrencilere {notlarını|grade+lArI(n)I}
+1| vermesi gerekiyor. Öğretmen notlandırma için kendi {algoritmasını|algorithm+(s)I(n)I} geliştiriyordu.
+2| Tek sorun, notlandırmada kullandığı {kodu|code+(y)I} kaybetmiş olması.
+3| Sana bazı öğrencilerin not ortalamalarının bir {listesini|list+(s)I(n)I} verdi ve aşağıdaki {tabloyu|table+(y)I}
+4| kullanarak harf {notlarının|grade+lArI(n)In} {listesini|list+(s)I(n)I} {çıktı olarak verebilecek|output+ olarak verebilecek} bir {fonksiyon|function} yazman gerekiyor:
+21| Örnek:
+### 82.0
+0| Bir {karakter dizisi|string} alan ve {karakter dizisinin|string+(n)In}
+1| {uzunluğu|length+(s)I} bir {asal sayıysa|prime number+(y)sA} True, değilse False {döndüren|return+ eden} bir {fonksiyon|function} yaz
+2| Örnekler
+### 83.0
+1| Pozitif bir n {tam sayısı|integer+(s)I} verildiğinde, 1 ile başlayan ya da biten n {basamaklı|digit+lI}
+2| pozitif {tam sayıların|integer+lAr(n)In} sayısını {döndür|return+ et}.
+### 84.0
+0| Pozitif bir N {tam sayısı|integer+(s)I} verildiğinde, {basamaklarının|digit+lArI(n)In} toplamını {ikili|binary} olarak {döndür|return+ et}.
+2| Örnek
+3| N = 1000 için {basamakların|digit+lAr(n)In} {toplamı|sum+(s)I} 1 olur, {çıktı|output} "1" olmalı.
+4| N = 150 için {basamakların|digit+lAr(n)In} {toplamı|sum+(s)I} 6 olur, {çıktı|output} "110" olmalı.
+5| N = 147 için {basamakların|digit+lAr(n)In} {toplamı|sum+(s)I} 12 olur, {çıktı|output} "1100" olmalı.
+7| {Değişkenler|variable+lAr}:
+8| @N {tam sayı|integer}
+9| {Kısıtlar|constraint+lAr}: 0 ≤ N ≤ 10000.
+10| {Çıktı|output}:
+11| {ikili|binary} sayıdan oluşan bir {karakter dizisi|string}
+### 85.0
+0| Boş olmayan bir lst {tam sayı|integer} {listesi|list+(s)I} veriliyor. Tek {indekslerdeki|index+lArDAkI} çift {elemanları|element+lArI} topla..
+3| Örnekler:
+### 86.0
+1| Bir {karakter dizisi|string} alan ve onun {sıralı sürümünü|ordered version+(n)I} {döndüren|return+ eden} bir {fonksiyon|function} yaz.
+2| Bir {karakter dizisinin|string+(n)In} {sıralı sürümü|ordered version}, ({boşlukla|space+(y)lA} ayrılmış) tüm {kelimelerin|word+lAr(n)In}, tüm {karakterleri|character+lArI}
+3| {ascii|ascii} {değerine|value+(s)I(n)A} göre {artan sırada|ascending order+DA} dizilmiş yeni bir {kelimeyle|word+(y)lA}
+4| değiştirildiği bir {karakter dizisidir|string+DIr}.
+5| {Not|note}: {Cümledeki|sentence+DAkI} {kelimelerin|word+lAr(n)In} ve boş {boşlukların|space+lAr(n)In} {sırasını|order+(s)I(n)I} korumalısın.
+7| Örneğin:
+8| anti_shuffle('Hi') sonucu 'Hi' {döndürür|return+ eder}
+9| anti_shuffle('hello') sonucu 'ehllo' {döndürür|return+ eder}
+10| anti_shuffle('Hello World!!!') sonucu 'Hello !!!Wdlor' {döndürür|return+ eder}
+### 87.0
+1| Sana {iç içe listeler|nested list+lAr} biçiminde iki boyutlu bir {veri|data} veriliyor;
+2| bu {veri|data} {matrise|matrix+(y)A} benzer, ancak {matrislerden|matrix+lArDAn} farklı olarak
+3| her {satır|row} farklı sayıda {sütun|column} içerebilir.
+4| lst ve x {tam sayısı|integer+(s)I} verildiğinde, {listedeki|list+DAkI} x {tam sayılarını|integer+lArI(n)I} bul
+5| ve öyle bir {demet|tuple} {listesi|list+(s)I}, [(x1, y1), (x2, y2) ...], {döndür|return+ et} ki
+6| her {demet|tuple} 0'dan başlayan bir {koordinat|coordinate} - ({satır|row}, {sütun|column}) olsun.
+7| {Koordinatları|coordinate+lArI} önce {satırlara|row+lAr(y)A} göre {artan sırada|ascending order+DA} {sırala|sort+ et}.
+8| Ayrıca {satırın|row+(n)In} {koordinatlarını|coordinate+lArI(n)I} {sütunlara|column+lAr(y)A} göre {azalan sırada|descending order+DA} {sırala|sort+ et}.
+10| Örnekler:
+### 88.0
+1| Negatif olmayan {tam sayılardan|integer+lArDAn} oluşan bir {dizi|array} verildiğinde, {sıralamadan|sort+ ettikten} sonra verilen {dizinin|array+(n)In} bir {kopyasını|copy+(s)I(n)I} {döndür|return+ et},
+2| sum( ilk {indeks|index} {değeri|value+(s)I}, son {indeks|index} {değeri|value+(s)I}) tekse verilen {diziyi|array+(y)I} {artan sırada|ascending order+DA} {sırala|sort+ et},
+3| sum( ilk {indeks|index} {değeri|value+(s)I}, son {indeks|index} {değeri|value+(s)I}) çiftse {azalan sırada|descending order+DA} {sırala|sort+ et}.
+5| {Not|note}:
+6| * verilen {diziyi|array+(y)I} değiştirme.
+8| Örnekler:
+### 89.0
+0| {Argüman|argument} olarak bir {karakter dizisi|string} alan ve {alfabenin|alphabet+(n)In}
+1| {döndürülmesiyle|rotate+ edilmesiyle} {şifrelenmiş|encrypt+ edilmiş} bir {karakter dizisi|string} {döndüren|return+ eden} encrypt adlı bir {fonksiyon|function} oluştur.
+2| {Alfabe|alphabet}, harfler
+3| iki çarpı iki basamak aşağı kayacak şekilde {döndürülmelidir|rotate+ edilmelidir}.
+4| Örneğin:
+5| encrypt('hi') sonucu 'lm' {döndürür|return+ eder}
+6| encrypt('asdfghjkl') sonucu 'ewhjklnop' {döndürür|return+ eder}
+7| encrypt('gf') sonucu 'kj' {döndürür|return+ eder}
+8| encrypt('et') sonucu 'ix' {döndürür|return+ eder}
+### 90.0
+1| Sana bir {tam sayı|integer} {listesi|list+(s)I} veriliyor.
+2| {Listenin|list+(n)In} 2. en küçük {elemanını|element+(s)I(n)I} {döndüren|return+ eden} next_smallest() adlı bir {fonksiyon|function} yaz.
+3| Böyle bir {eleman|element} yoksa None {döndür|return+ et}.
+### 91.0
+1| Sana {kelimelerden|word+lArDAn} oluşan bir {karakter dizisi|string} verilecek ve görevin can sıkıntılarının
+2| sayısını {saymak|count+ etmek}. Can sıkıntısı, "I" {kelimesiyle|word+(y)lA} başlayan bir {cümledir|sentence+DIr}.
+3| {Cümleler|sentence+lAr} '.', '?' ya da '!' ile ayrılır.
+5| Örneğin:
+### 92.0
+1| 3 sayı alan bir {fonksiyon|function} oluştur.
+2| Sayılardan biri diğer ikisinin {toplamına|sum+(s)I(n)A} eşitse ve tüm sayılar {tam sayıysa|integer+(y)sA} true {döndürür|return+ eder}.
+3| Diğer tüm durumlarda false {döndürür|return+ eder}.
+5| Örnekler
+### 93.0
+1| Bir {mesaj|message} alan ve onu şu şekilde {kodlayan|encode+ eden} bir {fonksiyon|function} yaz:
+2| tüm harflerin {büyük/küçük harf durumunu|swap case} tersine çevirir, {mesajdaki|message+DAkI} tüm {sesli harfleri|vowel+lArI}
+3| İngiliz alfabesinde o {sesli harften|vowel+DAn} 2 basamak sonra gelen
+4| harfle değiştirir.
+5| Yalnızca harfler olduğunu varsay.
+7| Örnekler:
+### 94.0
+0| Sana bir {tam sayı|integer} {listesi|list+(s)I} veriliyor.
+1| En büyük {asal|prime} {değeri|value+(y)I} bulup {basamaklarının|digit+lArI(n)In} {toplamını|sum+(s)I(n)I} {döndürmen|return+ etmen} gerekiyor.
+3| Örnekler:
+4| lst = [0,3,2,1,3,5,7,4,5,5,5,2,181,32,4,32,3,2,32,324,4,3] için {çıktı|output} 10 olmalı
+5| lst = [1,0,1,8,2,4597,2,1,3,40,1,2,1,2,4,2,5,1] için {çıktı|output} 25 olmalı
+6| lst = [1,3,1,32,5107,34,83278,109,163,23,2323,32,30,1,9,3] için {çıktı|output} 13 olmalı
+7| lst = [0,724,32,71,99,32,6,0,5,91,83,0,5,6] için {çıktı|output} 11 olmalı
+8| lst = [0,81,12,3,1,21] için {çıktı|output} 3 olmalı
+9| lst = [0,8,1,2,1,7] için {çıktı|output} 7 olmalı
+### 95.0
+1| Bir {sözlük|dictionary} verildiğinde, tüm {anahtarlar|key+lAr} {küçük harfli|lower case}
+2| {karakter dizileriyse|string+lAr(y)sA} ya da tüm {anahtarlar|key+lAr} {büyük harfli|upper case} {karakter dizileriyse|string+lAr(y)sA} True, değilse False {döndür|return+ et}.
+3| Verilen {sözlük|dictionary} boşsa {fonksiyon|function} False {döndürmelidir|return+ etmelidir}.
+4| Örnekler:
+5| check_dict_case({"a":"apple", "b":"banana"}) True {döndürmelidir|return+ etmelidir}.
+6| check_dict_case({"a":"apple", "A":"banana", "B":"banana"}) False {döndürmelidir|return+ etmelidir}.
+7| check_dict_case({"a":"apple", 8:"banana", "a":"apple"}) False {döndürmelidir|return+ etmelidir}.
+8| check_dict_case({"Name":"John", "Age":"36", "City":"Houston"}) False {döndürmelidir|return+ etmelidir}.
+9| check_dict_case({"STATE":"NC", "ZIP":"12345" }) True {döndürmelidir|return+ etmelidir}.
+### 96.0
+0| Negatif olmayan bir {tam sayı|integer} alan ve {asal sayı|prime number} olan ve n'den küçük olan ilk n
+1| {tam sayının|integer+(n)In} {dizisini|array+(s)I(n)I} {döndüren|return+ eden} bir {fonksiyon|function} {gerçekle|implement+ et}.
+2| örneğin:
+### 97.0
+0| İki {tam sayı|integer} alan ve {birler basamaklarının|unit digit+lArI(n)In}
+1| çarpımını {döndüren|return+ eden} {fonksiyonu|function+(y)I} tamamla.
+2| {Girdinin|input+(n)In} her zaman geçerli olduğunu varsay.
+3| Örnekler:
+4| multiply(148, 412) 16 {döndürmelidir|return+ etmelidir}.
+5| multiply(19, 28) 72 {döndürmelidir|return+ etmelidir}.
+6| multiply(2020, 1851) 0 {döndürmelidir|return+ etmelidir}.
+7| multiply(14,-15) 20 {döndürmelidir|return+ etmelidir}.

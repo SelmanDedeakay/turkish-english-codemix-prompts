@@ -1,0 +1,3 @@
+﻿model,n_tasks,n_prompt_pairs,mean_CMI_tier,mean_CMI_random,pass_tier_first,pass_random,d,lo,hi,pairs_tier_only_pass,pairs_random_only_pass
+Qwen2.5-3B,591,2621,18.145,18.21,42.922,42.812,0.11,-1.56,1.834,131,138
+Qwen2.5-7B,591,2621,18.145,18.21,51.075,50.867,0.208,-1.217,1.692,99,137
