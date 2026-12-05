@@ -19,7 +19,7 @@ repository-code: "https://github.com/SelmanDedeakay/turkish-english-codemix-prom
 keywords: [code-mixing, Turkish, large language models, code generation, prompt engineering]
 preferred-citation:
   type: article
-  title: "The Effect of Turkish-English Code-Mixed Prompts on the Performance of Large Language Models"
+  title: "The Effect of Turkish-English Code-Mixed Prompts on the Code Generation Performance of Large Language Models"
   authors:
     - family-names: "Dedeakayoğulları"
       given-names: "Selman"

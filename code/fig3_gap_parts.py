@@ -13,8 +13,8 @@ LABEL = {"ALL MODELS (task mean)": "All models"}
 PARTS = [("wording familiarity (EN − EN-PARA)", "Wording (EN − EN-PARA)", "#2A7DE1"),
          ("translation loss (EN-PARA − EN-BT)", "Translation (EN-PARA − EN-BT)", "#F37735"),
          ("prompt language (EN-BT − TR)", "Language (EN-BT − TR)", "#00B894")]
-plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "font.size": 14})
-fig, ax = plt.subplots(figsize=(7.265, 7.69), dpi=200)
+plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "font.size": 12})
+fig, ax = plt.subplots(figsize=(5.0, 5.6), dpi=290)
 h = 0.26
 for i, m in enumerate(ORDER):
     for j, (step, lab, col) in enumerate(PARTS):
@@ -27,7 +27,7 @@ ax.set_yticks(range(len(ORDER))); ax.set_yticklabels([LABEL.get(m, m) for m in O
 ax.grid(axis="x", color="#D9D9D9", lw=0.8, zorder=0); ax.set_axisbelow(True)
 for s in ("top", "right"): ax.spines[s].set_visible(False)
 ax.set_xlabel("Difference in pass@1 (pp)")
-fig.legend(loc="upper center", ncol=1, frameon=False, bbox_to_anchor=(0.6, 1.0), fontsize=13)
-fig.subplots_adjust(left=0.25, right=0.98, top=0.88, bottom=0.08)
+fig.legend(loc="upper center", ncol=1, frameon=False, bbox_to_anchor=(0.6, 1.0), fontsize=11.5)
+fig.subplots_adjust(left=0.33, right=0.97, top=0.85, bottom=0.09)
 fig.savefig("fig3_gap_parts.png")
 print("saved fig3_gap_parts.png")

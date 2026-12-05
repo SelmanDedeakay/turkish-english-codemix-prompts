@@ -97,3 +97,17 @@ pt = null(KK); bb = np.array([null(pd.concat([kg[t] for t in rng3.choice(kt, len
 f = KK[KK.EN == 0]; s_ = KK[KK.EN == 1]
 print('not solved with EN, solved with EN-PARA: %d/%d = %.1f [%.1f, %.1f]' % (f.EN_PARA.sum(), len(f), pt[0], *np.percentile(bb[:, 0], [2.5, 97.5])))
 print('solved with EN, not solved with EN-PARA: %d/%d = %.1f [%.1f, %.1f]' % ((1 - s_.EN_PARA).sum(), len(s_), pt[1], *np.percentile(bb[:, 1], [2.5, 97.5])))
+
+print('=========== Same pairs (Section IV-D): outcome changes TR -> mixed vs. EN -> EN-PARA, and EN-BT on the pairs solved only in EN')
+rng4 = np.random.default_rng(0)
+for b in B:
+    x = JJ.dropna(subset=[b, 'EN_PARA', 'EN_BT'])
+    g4 = {t: gg for t, gg in x.groupby('task')}; t4 = x.task.unique()
+    def st(y):
+        gap = y[(y.EN == 1) & (y.TR == 0)]
+        return [100 * (y.TR != y[b]).mean(), 100 * (y.EN != y.EN_PARA).mean(), 100 * ((y.TR != y[b]).mean() - (y.EN != y.EN_PARA).mean()),
+                100 * gap[b].mean(), 100 * gap.EN_BT.mean()]
+    pt = st(x); bs = np.array([st(pd.concat([g4[t] for t in rng4.choice(t4, len(t4))])) for _ in range(2000)])
+    lo, hi = np.percentile(bs, 2.5, 0), np.percentile(bs, 97.5, 0)
+    names = ['changed TR->mixed', 'changed EN->EN-PARA', 'difference', 'gap pairs solved by mixed', 'gap pairs solved by EN-BT']
+    print(b, 'pairs', len(x), '; '.join('%s %.1f [%.1f, %.1f]' % (n, pt[i], lo[i], hi[i]) for i, n in enumerate(names)))

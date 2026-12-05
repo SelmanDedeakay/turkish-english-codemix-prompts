@@ -1,0 +1,94 @@
+{
+ "date_utc": "2026-12-05T10:30:29+00:00",
+ "backend": "vllm",
+ "temperature": 0.0,
+ "max_new_tokens": 768,
+ "max_new_by_model": {
+  "google/gemma-4-E4B-it": 2048
+ },
+ "seed": 0,
+ "max_model_len": 4096,
+ "exec_timeout": 10,
+ "system_prompts": {
+  "en": "You are a Python programmer. Solve the task and reply with only the complete Python code in a single ```python code block.",
+  "tr": "Sen bir Python programcısısın. Görevi çöz ve yalnızca tam Python kodunu tek bir ```python kod bloğu içinde yaz."
+ },
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "failed_models": {},
+ "data_file": "/content/drive/MyDrive/CodeMix_TR_EN_ek/codemix_v6_ek.json.gz",
+ "data_sha1": "0ecfcb0c0cf36527ed235a66ee85eaff8a293f22",
+ "versions": {
+  "vllm": "0.34.0",
+  "transformers": "5.22.2",
+  "torch": "2.14.0",
+  "accelerate": "1.16.0",
+  "huggingface_hub": "2.6.0",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6"
+ },
+ "cuda_torch": "13.0",
+ "cudnn": 92801,
+ "gpu": "NVIDIA A100-SXM4-80GB, 81920 MiB, 580.82.07",
+ "nvidia_smi_cuda": "13.0",
+ "model_revisions": {
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+   "sha": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+   "last_modified": "2024-09-25 12:32:50+00:00"
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+   "sha": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+   "last_modified": "2024-09-25 12:33:00+00:00"
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+   "sha": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "last_modified": "2025-01-12 02:10:10+00:00"
+  },
+  "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ": {
+   "sha": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c",
+   "last_modified": "2025-01-12 02:15:55+00:00"
+  },
+  "Qwen/Qwen2.5-Coder-7B-Instruct": {
+   "sha": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+   "last_modified": "2025-01-12 02:03:41+00:00"
+  },
+  "Qwen/Qwen3-4B": {
+   "sha": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "last_modified": "2025-07-26 03:46:39+00:00"
+  },
+  "Qwen/Qwen3-8B": {
+   "sha": "b968826d9c46dd6066d109eabc6255188de91218",
+   "last_modified": "2025-07-26 03:49:13+00:00"
+  },
+  "google/gemma-4-E4B-it": {
+   "sha": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+   "last_modified": "2026-11-03 16:13:15+00:00"
+  },
+  "meta-llama/Llama-3.1-8B-Instruct": {
+   "sha": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "last_modified": "2024-09-25 17:00:57+00:00"
+  },
+  "meta-llama/Llama-3.2-3B-Instruct": {
+   "sha": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+   "last_modified": "2024-10-24 15:07:29+00:00"
+  },
+  "ytu-ce-cosmos/Turkish-Llama-8b-Instruct-v0.1": {
+   "sha": "1417b3d1e453cd91772919568f0bba5dbff9473b",
+   "last_modified": "2024-12-03 17:50:39+00:00"
+  }
+ },
+ "dataset_revisions": {
+  "google-research-datasets/mbpp": {
+   "sha": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+   "last_modified": "2024-01-04 14:26:37+00:00"
+  },
+  "openai/openai_humaneval": {
+   "sha": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+   "last_modified": "2024-01-04 16:08:05+00:00"
+  },
+  "evalplus/mbppplus": {
+   "sha": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+   "last_modified": "2024-04-17 10:28:25+00:00"
+  }
+ }
+}

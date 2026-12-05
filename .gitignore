@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# copies of files sent in the Claude app (paper drafts are not part of the package)
+Claude outputs/
+*.docx

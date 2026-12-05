@@ -1,6 +1,6 @@
 # Code-Mixed Prompts — doğrulama paketi (revizyon)
 
-Bu paket, "The Effect of Turkish-English Code-Mixed Prompts on the Performance of Large Language Models" makalesindeki sayıları problem bazındaki ham sonuçlardan yeniden üretmek için gerekenleri içerir.
+Bu paket, "The Effect of Turkish-English Code-Mixed Prompts on the Code Generation Performance of Large Language Models" makalesindeki sayıları problem bazındaki ham sonuçlardan yeniden üretmek için gerekenleri içerir.
 
 ## Deneyin üç çalıştırması
 
@@ -9,6 +9,7 @@ Bu paket, "The Effect of Turkish-English Code-Mixed Prompts on the Performance o
 | 1. İlk sürüm | `code/CodeMix_TR_EN_Deney_v2.ipynb` | `prompts/codemix_v3.json.gz` (MBPP istemlerinde üç `assert` satırı görünür) | 8 model | HumanEval sonuçları; MBPP sonuçları yalnızca karşılaştırma (Bölüm IV-A) |
 | 2. Ek modeller | `code/CodeMix_yeni_modeller.ipynb` | `prompts/codemix_v3.json.gz` | Gemma-4-E4B, Turkish-Llama-8B | HumanEval sonuçları; MBPP sonuçları yalnızca karşılaştırma |
 | 3. Revizyon | `code/CodeMix_revizyon.ipynb` | `prompts/codemix_v5_revizyon.json.gz` (MBPP istemlerinde testler yok, yerine fonksiyon imzası) | 10 model | Bütün MBPP sonuçları |
+| 4. Gemma 2048 token ve rastgele sıra | `code/CodeMix_gemma2048_random_order.ipynb` | `prompts/codemix_v6_random_orders.json.gz` (v5 + iki yeni rastgele sıra) | Gemma-4-E4B (2.048 token); rastgele sıra için 7 model | Duyarlılık analizleri (Bölüm IV-A ve IV-C); sonuçlar `results/gemma2048_random_order_long.csv`, ortam ve model sürümleri `results/run4_config.json` (çalıştırma sırasında veri dosyasının adı `codemix_v6_ek.json.gz` idi; içerik aynı) |
 
 Üç çalıştırmada da ayarlar aynıdır: aynı sistem mesajı, sıcaklık 0, 768 yeni token, aynı kod çıkarma ve testler, aynı kontrol istemleri (EN-PARA, EN-BT; yardımcı model çıktıları ilk çalıştırmadan kopyalandı). HumanEval istemleri üç çalıştırmada aynıdır.
 MBPP'de değişen tek şey: istemdeki üç `assert` satırının yerine referans çözümün fonksiyon imzası verildi (ör. `def remove_Occ(s, ch):`). Puanlama aynı üç testle yapılır, ama testler artık modele gösterilmez.
