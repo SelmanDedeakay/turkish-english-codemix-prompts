@@ -1,0 +1,62 @@
+{
+ "date_utc": "2026-12-14T08:07:57+00:00",
+ "backend": "vllm",
+ "temperature": 0.0,
+ "max_new_tokens": 768,
+ "max_new_by_model": {},
+ "seed": 0,
+ "max_model_len": 4096,
+ "exec_timeout": 10,
+ "system_prompts": {
+  "en": "You are a Python programmer. Solve the task and reply with only the complete Python code in a single ```python code block.",
+  "tr": "Sen bir Python programcısısın. Görevi çöz ve yalnızca tam Python kodunu tek bir ```python kod bloğu içinde yaz."
+ },
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "failed_models": {},
+ "data_file": "/content/drive/MyDrive/CodeMix_TR_EN_ek/codemix_v6_ek.json.gz",
+ "data_sha1": "0ecfcb0c0cf36527ed235a66ee85eaff8a293f22",
+ "versions": {
+  "vllm": "0.34.0",
+  "transformers": "5.22.2",
+  "torch": "2.14.0",
+  "accelerate": "1.16.0",
+  "huggingface_hub": "2.7.0",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6"
+ },
+ "cuda_torch": "13.0",
+ "cudnn": 92900,
+ "gpu": "NVIDIA L4, 23034 MiB, 580.82.07",
+ "nvidia_smi_cuda": "13.0",
+ "model_revisions": {
+  "BILGEM-AI/Bilge-9B-base": {
+   "sha": "80a1afcddd45b33cebad7924d3233316d33dde88",
+   "last_modified": "2026-12-11 07:30:51+00:00"
+  },
+  "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ": {
+   "sha": "eb3172f06a6d6b3a15f08947b0668d782e4d2d2c",
+   "last_modified": "2025-01-12 02:15:55+00:00"
+  },
+  "Qwen/Qwen3-8B-Base": {
+   "sha": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+   "last_modified": "2025-05-21 05:59:01+00:00"
+  }
+ },
+ "dataset_revisions": {
+  "google-research-datasets/mbpp": {
+   "sha": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+   "last_modified": "2024-01-04 14:26:37+00:00"
+  },
+  "openai/openai_humaneval": {
+   "sha": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+   "last_modified": "2024-01-04 16:08:05+00:00"
+  },
+  "evalplus/mbppplus": {
+   "sha": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+   "last_modified": "2024-04-17 10:28:25+00:00"
+  }
+ },
+ "repetition_penalty": 1.1,
+ "note": "Run 6: same notebook as run 5 with repetition_penalty=1.1 in SamplingParams (REP_PENALTY = 1.1 in code/CodeMix_base_models.ipynb). system_prompts is not used in completion mode."
+}

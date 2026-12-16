@@ -1,177 +1,177 @@
 ﻿subset,model,step,n_tasks,diff,lo,hi,p
-all tasks,Gemma-4-E4B,wording familiarity (EN − EN-PARA),664,-0.9036,-3.4639,1.6566,0.5666
-all tasks,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),664,4.3675,1.6566,7.2289,0.0031
-all tasks,Gemma-4-E4B,prompt language (EN-BT − TR),664,-1.6566,-4.8193,1.3554,0.3511
-all tasks,Gemma-4-E4B,total gap (EN − TR),664,1.8072,-1.2048,4.8193,0.276
-all tasks,Llama-3.2-3B,wording familiarity (EN − EN-PARA),664,0.6024,-2.259,3.1627,0.7436
-all tasks,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),664,1.0542,-1.506,3.7651,0.5052
-all tasks,Llama-3.2-3B,prompt language (EN-BT − TR),664,10.0904,6.4759,13.7048,0.0
-all tasks,Llama-3.2-3B,total gap (EN − TR),664,11.747,8.4337,15.2108,0.0
-all tasks,Llama-3.1-8B,wording familiarity (EN − EN-PARA),664,0.9036,-1.3554,3.1627,0.5118
-all tasks,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),664,2.7108,0.3012,5.2711,0.0505
-all tasks,Llama-3.1-8B,prompt language (EN-BT − TR),664,5.4217,2.4096,8.4337,0.0008
-all tasks,Llama-3.1-8B,total gap (EN − TR),664,9.0361,6.0241,12.0482,0.0
-all tasks,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),664,-0.753,-2.8614,1.506,0.6089
-all tasks,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),664,3.012,0.4518,5.4255,0.0286
-all tasks,Turkish-Llama-8B,prompt language (EN-BT − TR),664,4.6687,1.8072,7.6807,0.0029
-all tasks,Turkish-Llama-8B,total gap (EN − TR),664,6.9277,3.7651,9.7892,0.0
-all tasks,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),664,1.8072,-0.753,4.2206,0.1882
-all tasks,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),664,-0.4518,-3.012,2.4096,0.8264
-all tasks,Qwen2.5-1.5B,prompt language (EN-BT − TR),664,11.1446,7.8313,14.6084,0.0
-all tasks,Qwen2.5-1.5B,total gap (EN − TR),664,12.5,9.3373,15.8133,0.0
-all tasks,Qwen2.5-3B,wording familiarity (EN − EN-PARA),664,-0.3012,-3.012,2.4096,0.9132
-all tasks,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),664,3.012,0.4518,5.5723,0.0245
-all tasks,Qwen2.5-3B,prompt language (EN-BT − TR),664,6.7771,3.7651,9.9398,0.0
-all tasks,Qwen2.5-3B,total gap (EN − TR),664,9.488,6.1747,12.8012,0.0
-all tasks,Qwen2.5-7B,wording familiarity (EN − EN-PARA),664,2.7108,0.1506,5.2711,0.0414
-all tasks,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),664,2.5602,0.1506,5.1205,0.0639
-all tasks,Qwen2.5-7B,prompt language (EN-BT − TR),664,5.5723,2.1084,8.8855,0.001
-all tasks,Qwen2.5-7B,total gap (EN − TR),664,10.8434,7.6807,14.006,0.0
-all tasks,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),664,1.0542,-0.9036,2.8614,0.3604
-all tasks,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),664,3.1627,0.753,5.5723,0.0139
-all tasks,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),664,7.3795,4.5181,10.5422,0.0
-all tasks,Qwen2.5-Coder-7B,total gap (EN − TR),664,11.5964,8.5843,14.759,0.0
-all tasks,Qwen3-4B,wording familiarity (EN − EN-PARA),664,0.1506,-2.2628,2.5602,1.0
-all tasks,Qwen3-4B,translation loss (EN-PARA − EN-BT),664,2.8614,0.1506,5.5723,0.0422
-all tasks,Qwen3-4B,prompt language (EN-BT − TR),664,5.2711,2.259,8.1325,0.0008
-all tasks,Qwen3-4B,total gap (EN − TR),664,8.2831,5.2711,11.1446,0.0
-all tasks,Qwen3-8B,wording familiarity (EN − EN-PARA),664,0.1506,-2.1084,2.4096,1.0
-all tasks,Qwen3-8B,translation loss (EN-PARA − EN-BT),664,3.3133,0.753,5.7229,0.0141
-all tasks,Qwen3-8B,prompt language (EN-BT − TR),664,3.6145,0.753,6.4759,0.0172
-all tasks,Qwen3-8B,total gap (EN − TR),664,7.0783,4.0625,9.9435,0.0
-all tasks,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),664,0.5422,-0.4819,1.5813,0.1072
-all tasks,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),664,2.5602,1.2346,3.9311,0.0059
-all tasks,ALL MODELS (task mean),prompt language (EN-BT − TR),664,5.8283,4.3822,7.3795,0.0
-all tasks,ALL MODELS (task mean),total gap (EN − TR),664,8.9307,7.6657,10.3618,0.0
-controls verified,Gemma-4-E4B,wording familiarity (EN − EN-PARA),642,-0.6231,-3.271,1.8731,0.7239
-controls verified,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),642,4.6729,1.8692,7.7882,0.0018
-controls verified,Gemma-4-E4B,prompt language (EN-BT − TR),642,-2.0249,-5.1402,1.4019,0.2546
-controls verified,Gemma-4-E4B,total gap (EN − TR),642,2.0249,-0.9346,5.1402,0.2229
-controls verified,Llama-3.2-3B,wording familiarity (EN − EN-PARA),642,0.7788,-2.0249,3.2749,0.657
-controls verified,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),642,0.9346,-1.8692,3.5826,0.5716
-controls verified,Llama-3.2-3B,prompt language (EN-BT − TR),642,9.3458,5.7632,12.9283,0.0
-controls verified,Llama-3.2-3B,total gap (EN − TR),642,11.0592,7.6324,14.3302,0.0
-controls verified,Llama-3.1-8B,wording familiarity (EN − EN-PARA),642,1.2461,-1.0903,3.4268,0.3409
-controls verified,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),642,2.4922,0.0,4.8287,0.0805
-controls verified,Llama-3.1-8B,prompt language (EN-BT − TR),642,4.9844,1.7134,8.0997,0.0024
-controls verified,Llama-3.1-8B,total gap (EN − TR),642,8.7227,5.7593,11.6822,0.0
-controls verified,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),642,-0.9346,-3.271,1.4019,0.5118
-controls verified,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),642,3.5826,1.0903,6.0748,0.0086
-controls verified,Turkish-Llama-8B,prompt language (EN-BT − TR),642,4.2056,1.2461,7.3209,0.008
-controls verified,Turkish-Llama-8B,total gap (EN − TR),642,6.8536,3.7383,9.9688,0.0
-controls verified,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),642,1.7134,-0.6231,4.2056,0.2145
-controls verified,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),642,-0.4673,-3.1153,2.3364,0.8243
-controls verified,Qwen2.5-1.5B,prompt language (EN-BT − TR),642,10.9034,7.7882,14.1745,0.0
-controls verified,Qwen2.5-1.5B,total gap (EN − TR),642,12.1495,9.0343,15.4206,0.0
-controls verified,Qwen2.5-3B,wording familiarity (EN − EN-PARA),642,-0.6231,-3.271,2.1807,0.731
-controls verified,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),642,3.271,0.7749,5.7632,0.0154
-controls verified,Qwen2.5-3B,prompt language (EN-BT − TR),642,6.6978,3.5826,9.8131,0.0001
-controls verified,Qwen2.5-3B,total gap (EN − TR),642,9.3458,6.0748,12.6168,0.0
-controls verified,Qwen2.5-7B,wording familiarity (EN − EN-PARA),642,2.9595,0.6192,5.6075,0.0295
-controls verified,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),642,2.1807,-0.4673,4.8287,0.1249
-controls verified,Qwen2.5-7B,prompt language (EN-BT − TR),642,5.919,2.8037,9.3458,0.0005
-controls verified,Qwen2.5-7B,total gap (EN − TR),642,11.0592,7.9439,14.3302,0.0
-controls verified,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),642,1.4019,-0.4673,3.4268,0.211
-controls verified,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),642,3.271,1.0903,5.7632,0.0125
-controls verified,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),642,7.3209,4.3614,10.4361,0.0
-controls verified,Qwen2.5-Coder-7B,total gap (EN − TR),642,11.9938,9.0343,14.9533,0.0
-controls verified,Qwen3-4B,wording familiarity (EN − EN-PARA),642,0.3115,-2.1807,2.648,0.9007
-controls verified,Qwen3-4B,translation loss (EN-PARA − EN-BT),642,2.8037,0.1558,5.296,0.0505
-controls verified,Qwen3-4B,prompt language (EN-BT − TR),642,4.6729,1.5576,7.4766,0.0035
-controls verified,Qwen3-4B,total gap (EN − TR),642,7.7882,4.8287,10.9034,0.0
-controls verified,Qwen3-8B,wording familiarity (EN − EN-PARA),642,0.4673,-1.7134,2.648,0.7838
-controls verified,Qwen3-8B,translation loss (EN-PARA − EN-BT),642,3.1153,0.6231,5.7632,0.0245
-controls verified,Qwen3-8B,prompt language (EN-BT − TR),642,3.4268,0.4673,6.5421,0.0263
-controls verified,Qwen3-8B,total gap (EN − TR),642,7.0093,3.8941,9.8131,0.0
-controls verified,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),642,0.6698,-0.3738,1.7134,0.0723
-controls verified,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),642,2.5857,1.1834,4.0035,0.0075
-controls verified,ALL MODELS (task mean),prompt language (EN-BT − TR),642,5.5452,4.081,7.0249,0.0
-controls verified,ALL MODELS (task mean),total gap (EN − TR),642,8.8006,7.352,10.2652,0.0
-humaneval,Gemma-4-E4B,wording familiarity (EN − EN-PARA),164,-1.8293,-5.4878,1.2195,0.5078
-humaneval,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),164,12.1951,6.0976,17.6829,0.0002
-humaneval,Gemma-4-E4B,prompt language (EN-BT − TR),164,-5.4878,-12.1951,0.6098,0.136
-humaneval,Gemma-4-E4B,total gap (EN − TR),164,4.878,-0.6098,10.3659,0.1153
-humaneval,Llama-3.2-3B,wording familiarity (EN − EN-PARA),164,1.2195,-4.2683,6.7073,0.8318
-humaneval,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),164,7.3171,1.2195,13.4146,0.0227
-humaneval,Llama-3.2-3B,prompt language (EN-BT − TR),164,10.9756,3.6585,18.9024,0.0096
-humaneval,Llama-3.2-3B,total gap (EN − TR),164,19.5122,11.5854,27.439,0.0
-humaneval,Llama-3.1-8B,wording familiarity (EN − EN-PARA),164,-0.6098,-5.4878,4.2683,1.0
-humaneval,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),164,7.3171,1.2195,13.4146,0.029
-humaneval,Llama-3.1-8B,prompt language (EN-BT − TR),164,6.7073,-0.6098,13.4146,0.0895
-humaneval,Llama-3.1-8B,total gap (EN − TR),164,13.4146,6.7073,20.7317,0.0003
-humaneval,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),164,-2.439,-7.3171,3.0488,0.5034
-humaneval,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),164,10.3659,3.6585,17.0884,0.006
-humaneval,Turkish-Llama-8B,prompt language (EN-BT − TR),164,4.2683,-2.439,10.9756,0.281
-humaneval,Turkish-Llama-8B,total gap (EN − TR),164,12.1951,6.0976,18.2927,0.0003
-humaneval,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),164,1.8293,-3.6585,7.9268,0.6776
-humaneval,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),164,3.6585,-2.439,10.3659,0.3449
-humaneval,Qwen2.5-1.5B,prompt language (EN-BT − TR),164,10.3659,3.6585,17.6829,0.006
-humaneval,Qwen2.5-1.5B,total gap (EN − TR),164,15.8537,9.1463,22.561,0.0
-humaneval,Qwen2.5-3B,wording familiarity (EN − EN-PARA),164,0.0,-6.0976,5.4878,1.0
-humaneval,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),164,7.9268,1.8293,14.0244,0.0192
-humaneval,Qwen2.5-3B,prompt language (EN-BT − TR),164,7.9268,1.2195,15.2439,0.047
-humaneval,Qwen2.5-3B,total gap (EN − TR),164,15.8537,7.9268,23.7805,0.0002
-humaneval,Qwen2.5-7B,wording familiarity (EN − EN-PARA),164,5.4878,0.6098,10.9756,0.0636
-humaneval,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),164,6.7073,0.5945,12.8049,0.0614
-humaneval,Qwen2.5-7B,prompt language (EN-BT − TR),164,0.0,-7.3171,7.3171,1.0
-humaneval,Qwen2.5-7B,total gap (EN − TR),164,12.1951,4.878,19.5122,0.0012
-humaneval,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),164,-0.6098,-3.6585,2.439,1.0
-humaneval,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),164,8.5366,3.6585,14.0244,0.0026
-humaneval,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),164,3.6585,-1.8293,9.1463,0.3075
+all tasks,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),664,2.1084,-0.3012,4.5181,0.1034
+all tasks,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),664,-3.1627,-5.5723,-0.753,0.0125
+all tasks,Qwen2.5-1.5B,prompt language (EN-BT − TR),664,13.5542,10.3878,17.0181,0.0
+all tasks,Qwen2.5-1.5B,total gap (EN − TR),664,12.5,9.0361,15.8133,0.0
+all tasks,Qwen2.5-3B,wording familiarity (EN − EN-PARA),664,0.3012,-2.1122,2.8614,0.9076
+all tasks,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),664,-1.2048,-3.7651,1.2048,0.3961
+all tasks,Qwen2.5-3B,prompt language (EN-BT − TR),664,10.3916,7.2289,13.7048,0.0
+all tasks,Qwen2.5-3B,total gap (EN − TR),664,9.488,6.0241,12.8012,0.0
+all tasks,Qwen2.5-7B,wording familiarity (EN − EN-PARA),664,3.012,0.6024,5.2711,0.0187
+all tasks,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),664,0.1506,-2.1084,2.4096,1.0
+all tasks,Qwen2.5-7B,prompt language (EN-BT − TR),664,7.6807,4.5181,10.8434,0.0
+all tasks,Qwen2.5-7B,total gap (EN − TR),664,10.8434,7.8313,13.8592,0.0
+all tasks,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),664,1.3554,-0.4518,3.3133,0.1996
+all tasks,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),664,-1.3554,-3.3133,0.4518,0.211
+all tasks,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),664,11.5964,8.5843,14.6122,0.0
+all tasks,Qwen2.5-Coder-7B,total gap (EN − TR),664,11.5964,8.7349,14.6122,0.0
+all tasks,Llama-3.2-3B,wording familiarity (EN − EN-PARA),664,1.0542,-1.6566,3.6145,0.4999
+all tasks,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),664,-1.6566,-4.3675,0.9036,0.248
+all tasks,Llama-3.2-3B,prompt language (EN-BT − TR),664,12.3494,8.7349,15.9639,0.0
+all tasks,Llama-3.2-3B,total gap (EN − TR),664,11.747,8.1325,15.0602,0.0
+all tasks,Llama-3.1-8B,wording familiarity (EN − EN-PARA),664,0.4518,-1.9578,2.7108,0.8043
+all tasks,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),664,0.9036,-1.3554,3.1627,0.519
+all tasks,Llama-3.1-8B,prompt language (EN-BT − TR),664,7.6807,4.6687,10.6928,0.0
+all tasks,Llama-3.1-8B,total gap (EN − TR),664,9.0361,5.8735,12.0482,0.0
+all tasks,Qwen3-4B,wording familiarity (EN − EN-PARA),664,0.4518,-1.8072,2.7108,0.7877
+all tasks,Qwen3-4B,translation loss (EN-PARA − EN-BT),664,-0.3012,-2.564,2.1084,0.8991
+all tasks,Qwen3-4B,prompt language (EN-BT − TR),664,8.1325,5.2711,11.4458,0.0
+all tasks,Qwen3-4B,total gap (EN − TR),664,8.2831,5.2711,11.2952,0.0
+all tasks,Qwen3-8B,wording familiarity (EN − EN-PARA),664,0.9036,-1.2048,3.012,0.4799
+all tasks,Qwen3-8B,translation loss (EN-PARA − EN-BT),664,-0.3012,-2.259,1.8072,0.8877
+all tasks,Qwen3-8B,prompt language (EN-BT − TR),664,6.4759,3.6145,9.488,0.0
+all tasks,Qwen3-8B,total gap (EN − TR),664,7.0783,4.0663,10.0904,0.0
+all tasks,Gemma-4-E4B,wording familiarity (EN − EN-PARA),664,-1.0542,-3.4639,1.3554,0.4638
+all tasks,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),664,1.0542,-1.2086,3.4639,0.457
+all tasks,Gemma-4-E4B,prompt language (EN-BT − TR),664,1.8072,-1.2048,4.9736,0.2807
+all tasks,Gemma-4-E4B,total gap (EN − TR),664,1.8072,-1.0542,4.8193,0.276
+all tasks,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),664,0.753,-1.506,3.012,0.5966
+all tasks,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),664,-1.3554,-3.6145,0.9036,0.3057
+all tasks,Turkish-Llama-8B,prompt language (EN-BT − TR),664,7.5301,4.5143,10.5422,0.0
+all tasks,Turkish-Llama-8B,total gap (EN − TR),664,6.9277,4.0663,9.9398,0.0
+all tasks,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),664,0.9337,-0.0004,1.8524,0.034
+all tasks,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),664,-0.7229,-1.6416,0.2108,0.0197
+all tasks,ALL MODELS (task mean),prompt language (EN-BT − TR),664,8.7199,7.2587,10.2112,0.0
+all tasks,ALL MODELS (task mean),total gap (EN − TR),664,8.9307,7.5448,10.4066,0.0
+controls verified,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),647,2.0093,-0.3091,4.3277,0.1237
+controls verified,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),647,-2.7821,-5.255,-0.1546,0.03
+controls verified,Qwen2.5-1.5B,prompt language (EN-BT − TR),647,12.983,9.8918,16.3833,0.0
+controls verified,Qwen2.5-1.5B,total gap (EN − TR),647,12.2102,9.119,15.456,0.0
+controls verified,Qwen2.5-3B,wording familiarity (EN − EN-PARA),647,0.1546,-2.3184,2.6275,1.0
+controls verified,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),647,-1.2365,-3.7094,1.2365,0.3817
+controls verified,Qwen2.5-3B,prompt language (EN-BT − TR),647,10.2009,7.1097,13.6012,0.0
+controls verified,Qwen2.5-3B,total gap (EN − TR),647,9.119,5.7187,12.3648,0.0
+controls verified,Qwen2.5-7B,wording familiarity (EN − EN-PARA),647,3.0912,0.7728,5.5641,0.0187
+controls verified,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),647,0.1546,-2.0093,2.473,1.0
+controls verified,Qwen2.5-7B,prompt language (EN-BT − TR),647,7.728,4.4784,10.9737,0.0
+controls verified,Qwen2.5-7B,total gap (EN − TR),647,10.9737,7.8825,14.374,0.0
+controls verified,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),647,1.5456,-0.1546,3.4003,0.1433
+controls verified,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),647,-1.2365,-3.2457,0.7728,0.2682
+controls verified,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),647,11.4374,8.5008,14.5286,0.0
+controls verified,Qwen2.5-Coder-7B,total gap (EN − TR),647,11.7465,8.8099,14.6832,0.0
+controls verified,Llama-3.2-3B,wording familiarity (EN − EN-PARA),647,1.391,-1.2365,4.0185,0.362
+controls verified,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),647,-2.0093,-4.6368,0.4637,0.1597
+controls verified,Llama-3.2-3B,prompt language (EN-BT − TR),647,11.9011,8.6515,15.456,0.0
+controls verified,Llama-3.2-3B,total gap (EN − TR),647,11.2828,8.0371,14.8377,0.0
+controls verified,Llama-3.1-8B,wording familiarity (EN − EN-PARA),647,0.6182,-1.8547,2.9366,0.7035
+controls verified,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),647,0.6182,-1.7002,2.7821,0.694
+controls verified,Llama-3.1-8B,prompt language (EN-BT − TR),647,7.2643,4.1731,10.3555,0.0
+controls verified,Llama-3.1-8B,total gap (EN − TR),647,8.5008,5.5641,11.4374,0.0
+controls verified,Qwen3-4B,wording familiarity (EN − EN-PARA),647,0.3091,-1.8547,2.6275,0.8919
+controls verified,Qwen3-4B,translation loss (EN-PARA − EN-BT),647,-0.4637,-2.7821,1.8547,0.7948
+controls verified,Qwen3-4B,prompt language (EN-BT − TR),647,7.728,4.7913,10.8192,0.0
+controls verified,Qwen3-4B,total gap (EN − TR),647,7.5734,4.6368,10.6646,0.0
+controls verified,Qwen3-8B,wording familiarity (EN − EN-PARA),647,1.2365,-0.7728,3.4003,0.3123
+controls verified,Qwen3-8B,translation loss (EN-PARA − EN-BT),647,-0.6182,-2.6275,1.5456,0.6655
+controls verified,Qwen3-8B,prompt language (EN-BT − TR),647,6.3369,3.4003,9.119,0.0
+controls verified,Qwen3-8B,total gap (EN − TR),647,6.9552,3.864,9.8918,0.0
+controls verified,Gemma-4-E4B,wording familiarity (EN − EN-PARA),647,-0.9274,-3.2496,1.5456,0.5386
+controls verified,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),647,1.2365,-1.2365,3.5587,0.3817
+controls verified,Gemma-4-E4B,prompt language (EN-BT − TR),647,1.391,-1.5495,4.3315,0.4215
+controls verified,Gemma-4-E4B,total gap (EN − TR),647,1.7002,-1.391,4.7913,0.3149
+controls verified,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),647,0.6182,-1.5456,2.7821,0.6835
+controls verified,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),647,-1.2365,-3.4003,1.0819,0.3581
+controls verified,Turkish-Llama-8B,prompt language (EN-BT − TR),647,7.4189,4.4822,10.3555,0.0
+controls verified,Turkish-Llama-8B,total gap (EN − TR),647,6.8006,4.0185,9.7372,0.0
+controls verified,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),647,1.0046,0.0927,1.9938,0.0296
+controls verified,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),647,-0.7573,-1.7469,0.2164,0.0163
+controls verified,ALL MODELS (task mean),prompt language (EN-BT − TR),647,8.4389,6.9706,9.9691,0.0
+controls verified,ALL MODELS (task mean),total gap (EN − TR),647,8.6862,7.2635,10.2009,0.0
+humaneval,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),164,3.0488,-1.8293,8.5366,0.3593
+humaneval,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),164,-5.4878,-10.3659,-0.6098,0.0352
+humaneval,Qwen2.5-1.5B,prompt language (EN-BT − TR),164,18.2927,11.5854,25.0,0.0
+humaneval,Qwen2.5-1.5B,total gap (EN − TR),164,15.8537,8.5366,23.1707,0.0
+humaneval,Qwen2.5-3B,wording familiarity (EN − EN-PARA),164,-0.6098,-5.4878,4.2683,1.0
+humaneval,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),164,2.439,-3.0488,8.5366,0.5235
+humaneval,Qwen2.5-3B,prompt language (EN-BT − TR),164,14.0244,6.7073,21.3415,0.0006
+humaneval,Qwen2.5-3B,total gap (EN − TR),164,15.8537,8.5366,23.1707,0.0002
+humaneval,Qwen2.5-7B,wording familiarity (EN − EN-PARA),164,7.3171,2.439,12.8049,0.0118
+humaneval,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),164,-1.2195,-7.3171,4.2683,0.8318
+humaneval,Qwen2.5-7B,prompt language (EN-BT − TR),164,6.0976,-0.6098,12.8049,0.1102
+humaneval,Qwen2.5-7B,total gap (EN − TR),164,12.1951,5.4878,18.9024,0.0012
+humaneval,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),164,0.0,-3.0488,3.0488,1.0
+humaneval,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),164,-3.0488,-6.7073,0.0152,0.1797
+humaneval,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),164,14.6341,9.1463,20.7317,0.0
 humaneval,Qwen2.5-Coder-7B,total gap (EN − TR),164,11.5854,6.0976,17.0732,0.0002
-humaneval,Qwen3-4B,wording familiarity (EN − EN-PARA),164,-1.8293,-7.3171,3.0488,0.6476
-humaneval,Qwen3-4B,translation loss (EN-PARA − EN-BT),164,6.7073,0.0,13.4146,0.0708
-humaneval,Qwen3-4B,prompt language (EN-BT − TR),164,9.1463,2.439,15.8689,0.0135
-humaneval,Qwen3-4B,total gap (EN − TR),164,14.0244,7.9268,20.7317,0.0001
-humaneval,Qwen3-8B,wording familiarity (EN − EN-PARA),164,-0.6098,-3.6585,2.439,1.0
-humaneval,Qwen3-8B,translation loss (EN-PARA − EN-BT),164,6.0976,1.8293,10.9756,0.0213
-humaneval,Qwen3-8B,prompt language (EN-BT − TR),164,1.8293,-3.6585,7.9268,0.6776
-humaneval,Qwen3-8B,total gap (EN − TR),164,7.3171,1.8293,12.8049,0.0118
-humaneval,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),164,0.061,-1.8902,2.0137,0.8344
-humaneval,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),164,7.6829,4.5122,11.2805,0.0001
-humaneval,ALL MODELS (task mean),prompt language (EN-BT − TR),164,4.939,1.5854,8.1707,0.0002
-humaneval,ALL MODELS (task mean),total gap (EN − TR),164,12.6829,9.9375,15.6098,0.0
-mbpp,Gemma-4-E4B,wording familiarity (EN − EN-PARA),500,-0.6,-3.8,2.6,0.8072
-mbpp,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),500,1.8,-1.2,5.0,0.3135
-mbpp,Gemma-4-E4B,prompt language (EN-BT − TR),500,-0.4,-4.0,3.4,0.9142
-mbpp,Gemma-4-E4B,total gap (EN − TR),500,0.8,-2.8,4.2,0.7407
-mbpp,Llama-3.2-3B,wording familiarity (EN − EN-PARA),500,0.4,-2.6,3.6,0.8991
-mbpp,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),500,-1.0,-4.0,2.0,0.5966
-mbpp,Llama-3.2-3B,prompt language (EN-BT − TR),500,9.8,5.6,13.805,0.0
+humaneval,Llama-3.2-3B,wording familiarity (EN − EN-PARA),164,1.8293,-4.2683,7.9268,0.69
+humaneval,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),164,-0.6098,-6.7073,4.878,1.0
+humaneval,Llama-3.2-3B,prompt language (EN-BT − TR),164,18.2927,10.3659,26.2195,0.0
+humaneval,Llama-3.2-3B,total gap (EN − TR),164,19.5122,12.1951,27.439,0.0
+humaneval,Llama-3.1-8B,wording familiarity (EN − EN-PARA),164,-1.8293,-6.7073,3.6585,0.6636
+humaneval,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),164,1.8293,-3.6585,7.3171,0.6636
+humaneval,Llama-3.1-8B,prompt language (EN-BT − TR),164,13.4146,6.7073,20.7317,0.0005
+humaneval,Llama-3.1-8B,total gap (EN − TR),164,13.4146,6.7073,20.122,0.0003
+humaneval,Qwen3-4B,wording familiarity (EN − EN-PARA),164,-0.6098,-5.4878,3.6585,1.0
+humaneval,Qwen3-4B,translation loss (EN-PARA − EN-BT),164,-0.6098,-6.0976,4.878,1.0
+humaneval,Qwen3-4B,prompt language (EN-BT − TR),164,15.2439,8.5366,21.9512,0.0
+humaneval,Qwen3-4B,total gap (EN − TR),164,14.0244,7.3171,20.7317,0.0001
+humaneval,Qwen3-8B,wording familiarity (EN − EN-PARA),164,0.0,-3.0488,3.0488,1.0
+humaneval,Qwen3-8B,translation loss (EN-PARA − EN-BT),164,1.2195,-1.8293,4.2683,0.6875
+humaneval,Qwen3-8B,prompt language (EN-BT − TR),164,6.0976,0.6098,11.5854,0.0525
+humaneval,Qwen3-8B,total gap (EN − TR),164,7.3171,2.439,12.8049,0.0118
+humaneval,Gemma-4-E4B,wording familiarity (EN − EN-PARA),164,-3.0488,-7.3171,0.6098,0.2266
+humaneval,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),164,2.439,-1.2195,6.0976,0.3438
+humaneval,Gemma-4-E4B,prompt language (EN-BT − TR),164,5.4878,0.0,11.5854,0.0931
+humaneval,Gemma-4-E4B,total gap (EN − TR),164,4.878,0.0,10.3659,0.1153
+humaneval,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),164,0.6098,-4.2683,5.4878,1.0
+humaneval,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),164,-1.2195,-7.3171,4.2683,0.8388
+humaneval,Turkish-Llama-8B,prompt language (EN-BT − TR),164,12.8049,5.4878,20.122,0.0008
+humaneval,Turkish-Llama-8B,total gap (EN − TR),164,12.1951,6.0976,18.2927,0.0003
+humaneval,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),164,0.6707,-1.1601,2.5,0.3615
+humaneval,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),164,-0.4268,-2.3171,1.5854,0.2492
+humaneval,ALL MODELS (task mean),prompt language (EN-BT − TR),164,12.439,9.3293,15.1829,0.0
+humaneval,ALL MODELS (task mean),total gap (EN − TR),164,12.6829,9.878,15.6098,0.0
+mbpp,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),500,1.8,-0.6,4.4,0.2327
+mbpp,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),500,-2.4,-5.2,0.4,0.1189
+mbpp,Qwen2.5-1.5B,prompt language (EN-BT − TR),500,12.0,8.4,15.6,0.0
+mbpp,Qwen2.5-1.5B,total gap (EN − TR),500,11.4,7.8,15.0,0.0
+mbpp,Qwen2.5-3B,wording familiarity (EN − EN-PARA),500,0.6,-2.4,3.4,0.7877
+mbpp,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),500,-2.4,-5.2,0.205,0.1038
+mbpp,Qwen2.5-3B,prompt language (EN-BT − TR),500,9.2,5.6,12.8,0.0
+mbpp,Qwen2.5-3B,total gap (EN − TR),500,7.4,3.8,10.8,0.0001
+mbpp,Qwen2.5-7B,wording familiarity (EN − EN-PARA),500,1.6,-1.0,4.0,0.302
+mbpp,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),500,0.6,-2.0,3.2,0.7493
+mbpp,Qwen2.5-7B,prompt language (EN-BT − TR),500,8.2,4.6,11.8,0.0
+mbpp,Qwen2.5-7B,total gap (EN − TR),500,10.4,6.8,13.8,0.0
+mbpp,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),500,1.8,-0.4,4.0,0.1628
+mbpp,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),500,-0.8,-3.0,1.4,0.5966
+mbpp,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),500,10.6,7.2,14.2,0.0
+mbpp,Qwen2.5-Coder-7B,total gap (EN − TR),500,11.6,8.2,15.2,0.0
+mbpp,Llama-3.2-3B,wording familiarity (EN − EN-PARA),500,0.8,-2.2,3.6,0.6835
+mbpp,Llama-3.2-3B,translation loss (EN-PARA − EN-BT),500,-2.0,-4.8,0.8,0.2026
+mbpp,Llama-3.2-3B,prompt language (EN-BT − TR),500,10.4,6.8,14.4,0.0
 mbpp,Llama-3.2-3B,total gap (EN − TR),500,9.2,5.4,13.0,0.0
-mbpp,Llama-3.1-8B,wording familiarity (EN − EN-PARA),500,1.4,-1.2,4.0,0.3489
-mbpp,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),500,1.2,-1.4,4.0,0.4799
-mbpp,Llama-3.1-8B,prompt language (EN-BT − TR),500,5.0,1.6,8.4,0.0052
+mbpp,Llama-3.1-8B,wording familiarity (EN − EN-PARA),500,1.2,-1.4,3.8,0.4514
+mbpp,Llama-3.1-8B,translation loss (EN-PARA − EN-BT),500,0.6,-1.8,3.0,0.7493
+mbpp,Llama-3.1-8B,prompt language (EN-BT − TR),500,5.8,2.595,9.4,0.0013
 mbpp,Llama-3.1-8B,total gap (EN − TR),500,7.6,4.4,11.0,0.0
-mbpp,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),500,-0.2,-2.6,2.205,1.0
-mbpp,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),500,0.6,-1.8,3.0,0.7552
-mbpp,Turkish-Llama-8B,prompt language (EN-BT − TR),500,4.8,1.6,8.0,0.0063
-mbpp,Turkish-Llama-8B,total gap (EN − TR),500,5.2,2.0,8.4,0.0025
-mbpp,Qwen2.5-1.5B,wording familiarity (EN − EN-PARA),500,1.8,-1.0,4.405,0.243
-mbpp,Qwen2.5-1.5B,translation loss (EN-PARA − EN-BT),500,-1.8,-4.6,1.005,0.2806
-mbpp,Qwen2.5-1.5B,prompt language (EN-BT − TR),500,11.4,7.8,15.0,0.0
-mbpp,Qwen2.5-1.5B,total gap (EN − TR),500,11.4,7.8,15.2,0.0
-mbpp,Qwen2.5-3B,wording familiarity (EN − EN-PARA),500,-0.4,-3.4,2.6,0.8974
-mbpp,Qwen2.5-3B,translation loss (EN-PARA − EN-BT),500,1.4,-1.2,4.0,0.3713
-mbpp,Qwen2.5-3B,prompt language (EN-BT − TR),500,6.4,3.0,9.8,0.0004
-mbpp,Qwen2.5-3B,total gap (EN − TR),500,7.4,3.4,11.0,0.0001
-mbpp,Qwen2.5-7B,wording familiarity (EN − EN-PARA),500,1.8,-1.0,4.6,0.2624
-mbpp,Qwen2.5-7B,translation loss (EN-PARA − EN-BT),500,1.2,-1.4,3.8,0.4614
-mbpp,Qwen2.5-7B,prompt language (EN-BT − TR),500,7.4,3.8,11.0,0.0001
-mbpp,Qwen2.5-7B,total gap (EN − TR),500,10.4,6.8,14.2,0.0
-mbpp,Qwen2.5-Coder-7B,wording familiarity (EN − EN-PARA),500,1.6,-0.8,4.0,0.243
-mbpp,Qwen2.5-Coder-7B,translation loss (EN-PARA − EN-BT),500,1.4,-1.2,4.0,0.3817
-mbpp,Qwen2.5-Coder-7B,prompt language (EN-BT − TR),500,8.6,4.995,12.0,0.0
-mbpp,Qwen2.5-Coder-7B,total gap (EN − TR),500,11.6,8.0,15.2,0.0
-mbpp,Qwen3-4B,wording familiarity (EN − EN-PARA),500,0.8,-1.8,3.6,0.6655
-mbpp,Qwen3-4B,translation loss (EN-PARA − EN-BT),500,1.6,-1.2,4.4,0.3123
-mbpp,Qwen3-4B,prompt language (EN-BT − TR),500,4.0,0.4,7.2,0.0245
-mbpp,Qwen3-4B,total gap (EN − TR),500,6.4,3.0,10.0,0.0004
-mbpp,Qwen3-8B,wording familiarity (EN − EN-PARA),500,0.4,-2.4,3.2,0.8854
-mbpp,Qwen3-8B,translation loss (EN-PARA − EN-BT),500,2.4,-0.4,5.2,0.148
-mbpp,Qwen3-8B,prompt language (EN-BT − TR),500,4.2,0.8,7.405,0.017
-mbpp,Qwen3-8B,total gap (EN − TR),500,7.0,3.6,10.4,0.0001
-mbpp,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),500,0.7,-0.56,1.86,0.0737
-mbpp,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),500,0.88,-0.56,2.26,0.635
-mbpp,ALL MODELS (task mean),prompt language (EN-BT − TR),500,6.12,4.52,7.74,0.0
-mbpp,ALL MODELS (task mean),total gap (EN − TR),500,7.7,6.14,9.4,0.0
+mbpp,Qwen3-4B,wording familiarity (EN − EN-PARA),500,0.8,-1.8,3.4,0.6358
+mbpp,Qwen3-4B,translation loss (EN-PARA − EN-BT),500,-0.2,-2.8,2.2,1.0
+mbpp,Qwen3-4B,prompt language (EN-BT − TR),500,5.8,2.6,9.4,0.0013
+mbpp,Qwen3-4B,total gap (EN − TR),500,6.4,3.2,10.0,0.0004
+mbpp,Qwen3-8B,wording familiarity (EN − EN-PARA),500,1.2,-1.4,3.8,0.4514
+mbpp,Qwen3-8B,translation loss (EN-PARA − EN-BT),500,-0.8,-3.4,1.8,0.6516
+mbpp,Qwen3-8B,prompt language (EN-BT − TR),500,6.6,3.2,10.005,0.0002
+mbpp,Qwen3-8B,total gap (EN − TR),500,7.0,3.6,10.405,0.0001
+mbpp,Gemma-4-E4B,wording familiarity (EN − EN-PARA),500,-0.4,-3.2,2.6,0.8939
+mbpp,Gemma-4-E4B,translation loss (EN-PARA − EN-BT),500,0.6,-2.4,3.4,0.7877
+mbpp,Gemma-4-E4B,prompt language (EN-BT − TR),500,0.6,-2.8,4.2,0.8243
+mbpp,Gemma-4-E4B,total gap (EN − TR),500,0.8,-2.8,4.4,0.7407
+mbpp,Turkish-Llama-8B,wording familiarity (EN − EN-PARA),500,0.8,-1.6,3.2,0.6271
+mbpp,Turkish-Llama-8B,translation loss (EN-PARA − EN-BT),500,-1.4,-3.8,1.0,0.324
+mbpp,Turkish-Llama-8B,prompt language (EN-BT − TR),500,5.8,2.4,9.2,0.0011
+mbpp,Turkish-Llama-8B,total gap (EN − TR),500,5.2,2.0,8.6,0.0025
+mbpp,ALL MODELS (task mean),wording familiarity (EN − EN-PARA),500,1.02,-0.04,2.12,0.0514
+mbpp,ALL MODELS (task mean),translation loss (EN-PARA − EN-BT),500,-0.82,-1.9,0.2,0.0414
+mbpp,ALL MODELS (task mean),prompt language (EN-BT − TR),500,7.5,5.9395,9.1405,0.0
+mbpp,ALL MODELS (task mean),total gap (EN − TR),500,7.7,6.08,9.28,0.0

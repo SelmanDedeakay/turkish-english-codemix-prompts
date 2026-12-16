@@ -1,4 +1,4 @@
-"""Table VII (recovery and break rates) and the stability numbers in Section IV-D.
+"""Table VIII (recovery and break rates) and the stability numbers in Section IV-D.
 Usage: python recovery_stability.py   (runs from any folder; writes recovery.csv and stability.csv to the current folder)"""
 import os
 BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -86,7 +86,7 @@ for i in range(2000):
     r,_=rr(pd.concat([fg[t] for t in rng.choice(ft,len(ft))])); bd.append(r[3]-r[0])
 print('recovery 30+ minus 0-10: %.1f [%.1f, %.1f]'%(rec[3]-rec[0],np.percentile(bd,2.5),np.percentile(bd,97.5)))
 
-print('=========== Rewording baseline for Table VII: EN-PARA against the original EN prompt (model-problem pairs)')
+print('=========== Rewording baseline for Table VIII: EN-PARA against the original EN prompt (model-problem pairs)')
 rng3 = np.random.default_rng(0)
 KK = J.join(ctl).reset_index().dropna(subset=['EN_PARA'])
 kg = {t: g for t, g in KK.groupby('task')}; kt = KK.task.unique()

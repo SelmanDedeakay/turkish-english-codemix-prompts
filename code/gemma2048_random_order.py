@@ -45,10 +45,8 @@ for lab, W in (("768", W7), ("2048", W20)):
     from scipy.stats import binomtest; print("    McNemar exact p = %.4f (TR better %d, EN better %d)" % (binomtest(s, s + l).pvalue if s + l else 1, s, l))
     for b in B:
         x = W[W[b].notna()]; print("    %s n=%d to EN %s to TR %s" % (b, len(x), fmt(ci(x[b] - x.EN)), fmt(ci(x[b] - x.TR))))
-    x = W.dropna(subset=["EN_PARA", "EN_BT"])
-    print("    contrasts: wording %s translation %s language %s" % (fmt(ci(x.EN - x.EN_PARA)), fmt(ci(x.EN_PARA - x.EN_BT)), fmt(ci(x.EN_BT - x.TR))))
 # reproducibility: answers that did not reach 768 tokens should be the same with 2,048 (greedy)
-a = G7[G7.set.isin(["main", "control"])][["id", "passed", "n_out", "truncated"]]; b = G20[G20.set.isin(["main", "control"])][["id", "passed", "n_out"]]
+a = G7[G7.set == "main"][["id", "passed", "n_out", "truncated"]]; b = G20[G20.set == "main"][["id", "passed", "n_out"]]   # main prompts only: the control prompts were revised after this run
 j = a.merge(b, on="id", suffixes=("_768", "_2048"))
 nt = j[~j.truncated.astype(str).eq("True")]
 print("matched answers %d; not truncated at 768: %d; same outcome %.2f%%; same length %.2f%%" % (len(j), len(nt), 100 * (nt.passed_768 == nt.passed_2048).mean(), 100 * (nt.n_out_768 == nt.n_out_2048).mean()))
@@ -64,8 +62,6 @@ for b in B:
     x = Wall[Wall[b].notna()].groupby("task")[[b, "TR", "EN"]].mean(); v = (x[b] - x.TR).values
     rows.append(dict(range=b, n=len(x), to_EN=fmt(ci(x[b] - x.EN)), to_TR=fmt(ci(v)), p=wilcoxon(v).pvalue))
 t = pd.DataFrame(rows); t["p_holm"] = multipletests(t.p, method="holm")[1]; print(t.round(4).to_string(index=False))
-x = Wall.dropna(subset=["EN_PARA", "EN_BT"]).groupby("task").mean()
-print("contrasts (ten models): wording %s translation %s language %s" % (fmt(ci(x.EN - x.EN_PARA)), fmt(ci(x.EN_PARA - x.EN_BT)), fmt(ci(x.EN_BT - x.TR))))
 
 print("\n=================== ITEM 2: random switching orders")
 ORDER_MODELS = ["Qwen2.5-3B", "Qwen2.5-7B", "Llama-3.2-3B", "Llama-3.1-8B", "Qwen3-8B", "Gemma-4-E4B", "Turkish-Llama-8B"]

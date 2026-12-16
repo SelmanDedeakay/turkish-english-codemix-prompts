@@ -1,4 +1,4 @@
-"""Recomputes Tables III-VII of the paper (Table V = the 235-problem table, Table VI = each range against EN and TR)
+"""Recomputes Tables IV-VIII of the paper (Table VI = the 235-problem table, Table VII = each range against EN and TR)
 and the numbers of Section IV-C from results/all_results_long.csv.
 Usage: python tables_from_results.py ../results/all_results_long.csv
 Bootstrap intervals use a fixed seed; they can differ from the paper in the last digit."""
@@ -21,29 +21,29 @@ def ci(v, n=2000):
     v = np.asarray(v, float); bs = [rng.choice(v, len(v)).mean() for _ in range(n)]
     return 100 * v.mean(), 100 * np.percentile(bs, 2.5), 100 * np.percentile(bs, 97.5)
 fmt = lambda t: "%+.1f [%+.1f, %+.1f]" % t
-print("\n=== Table III: pass@1 (%) ===")
+print("\n=== Table IV: pass@1 (%) ===")
 t3 = J.groupby("m")[["EN", "EN_PARA", "EN_BT", "TR"] + B].mean().loc[ORDER] * 100
 t3.loc["Mean of models"] = t3.mean(); t3.loc["Problems"] = [J[J.m == ORDER[0]][c].notna().sum() for c in t3.columns]
 print(t3.round(1).to_string())
-print("\n=== Table IV: parts of the EN-TR difference (pp, 95% CI), mean over models per problem ===")
+print("\n=== Table V: parts of the EN-TR difference (pp, 95% CI), mean over models per problem ===")
 T = J.groupby("task")[["EN", "EN_PARA", "EN_BT", "TR"]].mean()
 ok = d[(d.set == "control")].groupby("task").ctrl_ok.all()
 subsets = {"All (664)": T.index, "Verified": ok[ok].index, "MBPP": [t for t in T.index if t.startswith("mbpp")], "HumanEval": [t for t in T.index if t.startswith("humaneval")]}
 for name, idx in subsets.items():
     x = T.loc[idx]
     print("%-12s n=%d  wording %s | translation %s | language %s | total %s" % (name, len(x), fmt(ci(x.EN - x.EN_PARA)), fmt(ci(x.EN_PARA - x.EN_BT)), fmt(ci(x.EN_BT - x.TR)), fmt(ci(x.EN - x.TR))))
-print("\n=== Table VI: each CMI range against EN and TR on the same problems (mean over models per problem) ===")
+print("\n=== Table VII: each CMI range against EN and TR on the same problems (mean over models per problem) ===")
 rows = []
 for b in B:
     x = J[J[b].notna()].groupby("task")[[b, "EN", "TR"]].mean()
     rows.append(dict(range=b, problems=len(x), in_range=100 * x[b].mean(), EN=100 * x.EN.mean(), TR=100 * x.TR.mean(), to_EN=fmt(ci(x[b] - x.EN)), to_TR=fmt(ci(x[b] - x.TR)), p_TR=wilcoxon(x[b] - x.TR).pvalue))
 t5 = pd.DataFrame(rows); t5["p_TR_holm"] = multipletests(t5.p_TR, method="holm")[1]
 print(t5.round(3).to_string(index=False))
-print("\n=== Table VII: recovery and break rate (model-problem pairs) ===")
+print("\n=== Table VIII: recovery and break rate (model-problem pairs) ===")
 for b in B:
     x = J[J[b].notna()]; gap = x[(x.EN == 1) & (x.TR == 0)]; trp = x[x.TR == 1]
     print("%-6s recovered %d/%d = %.1f%% | broken %d/%d = %.1f%%" % (b, gap[b].sum(), len(gap), 100 * gap[b].mean(), (1 - trp[b]).sum(), len(trp), 100 * (1 - trp[b]).mean()))
-print("\n=== Table V: 235 problems that have a version in all four ranges: pass@1 (%) on the same problems ===")
+print("\n=== Table VI: 235 problems that have a version in all four ranges: pass@1 (%) on the same problems ===")
 F = J.dropna(subset=B); assert F.task.nunique() == 235
 t = F.groupby("m")[["EN", "TR"] + B].mean().loc[ORDER] * 100; t.loc["Mean of models"] = t.mean()
 print(t.round(1).to_string())
