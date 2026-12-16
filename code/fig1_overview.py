@@ -10,7 +10,7 @@ boxes = [("Benchmarks", ["MBPP (500 problems) and HumanEval (164 problems)"]),
          ("Turkish translation", ["Description translated; technical terms marked", "with their English equivalents"]),
          ("Step-by-step switching", ["Terms switched to English one at a time", "(K terms → K mixed versions)"]),
          ("CMI and ranges", ["CMI of every version; ranges 0–10, 10–20, 20–30, 30+"]),
-         ("Prompt sets", ["English (664) · Turkish (664) · Mixed (3,283)", "Controls: EN-PARA (reworded), EN-BT (back-translated)"]),
+         ("Prompt sets", ["English (664) · Turkish (664) · Mixed (3,283)", "Controls: EN-PARA · EN-BT · TR-PARA"]),
          ("Generation and execution", ["10 open-weight models, temperature 0, zero-shot", "Code run with hidden tests; pass@1 and token count"]),
          ("Analyses", ["Paired tests · EN–TR parts · Regression", "Recovery/break · Stability · Term effects"])]
 x0, x1 = 0.44, 5.27; y = 0.12; gap = 0.215
