@@ -13,13 +13,13 @@ LABEL = {"ALL MODELS (task mean)": "All models"}
 PARTS = [("wording familiarity (EN − EN-PARA)", "Wording (EN − EN-PARA)", "#2A7DE1"),
          ("translation loss (EN-PARA − EN-BT)", "Translation (EN-PARA − EN-BT)", "#F37735"),
          ("prompt language (EN-BT − TR)", "Language (EN-BT − TR)", "#00B894")]
-plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"], "font.size": 12})
+plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"], "ps.fonttype": 42, "pdf.fonttype": 42, "font.size": 12})
 fig, ax = plt.subplots(figsize=(5.0, 5.6), dpi=290)
 h = 0.26
 for i, m in enumerate(ORDER):
     for j, (step, lab, col) in enumerate(PARTS):
         r = c[(c.model == m) & (c.step == step)].iloc[0]; y = i + (j - 1) * h
-        ax.barh(y, r["diff"], height=h, color=col, label=lab if i == 0 else None, zorder=2)
+        ax.barh(y, r["diff"], height=h, color=col, hatch=["", "///", "..."][j], edgecolor="white", lw=0, label=lab if i == 0 else None, zorder=2)   # patterns in addition to colours
         ax.errorbar(r["diff"], y, xerr=[[r["diff"] - r.lo], [r.hi - r["diff"]]], fmt="none", ecolor="#222222", elinewidth=1.2, capsize=3, zorder=3)
 ax.axhline(len(ORDER) - 1.5, color="#777777", ls=":", lw=1)
 ax.axvline(0, color="black", lw=1.2, zorder=1)
@@ -29,5 +29,5 @@ for s in ("top", "right"): ax.spines[s].set_visible(False)
 ax.set_xlabel("Difference in pass@1 (pp)")
 fig.legend(loc="upper center", ncol=1, frameon=False, bbox_to_anchor=(0.6, 1.0), fontsize=11.5)
 fig.subplots_adjust(left=0.33, right=0.97, top=0.85, bottom=0.09)
-fig.savefig("fig3_gap_parts.png")
+fig.savefig("fig3_gap_parts.png", dpi=600); fig.savefig("Fig3.eps")
 print("saved fig3_gap_parts.png")

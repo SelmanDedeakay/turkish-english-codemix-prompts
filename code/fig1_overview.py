@@ -3,7 +3,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-plt.rcParams.update({"font.family": "serif", "font.serif": ["Liberation Serif", "Times New Roman", "DejaVu Serif"]})
+plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"], "ps.fonttype": 42, "pdf.fonttype": 42})
 W, H = 1093 / 200, 1656 / 200
 fig = plt.figure(figsize=(W, H), dpi=200); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(H, 0); ax.axis("off")
 boxes = [("Benchmarks", ["MBPP (500 problems) and HumanEval (164 problems)"]),
@@ -28,4 +28,4 @@ for i, (title, lines) in enumerate(boxes):
 for label, a, b in (("DATA", 0, 3), ("PROMPTS", 4, 4), ("EVALUATION", 5, 6)):
     top = boxes[a][0]; bot = boxes[b][0] + boxes[b][1]
     ax.text(0.17, (top + bot) / 2, label, rotation=90, ha="center", va="center", fontsize=12, color="#757575", fontweight="bold")
-fig.savefig("fig1_overview.png"); print("saved fig1_overview.png")
+fig.savefig("fig1_overview.png", dpi=600); fig.savefig("Fig1.eps"); print("saved fig1_overview.png")
